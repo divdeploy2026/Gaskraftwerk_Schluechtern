@@ -1,0 +1,14 @@
+services:
+  faktencheck:
+    build: .
+    image: bi-faktencheck-frankcube
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./daten/arbeitsstand:/daten
+    environment:
+      # Für KI-Neuprüfungen: Schlüssel hier eintragen oder vor dem Start exportieren.
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+      - KI_MODELL=${KI_MODELL:-claude-opus-5-6}
+      - KI_WEBSUCHE=${KI_WEBSUCHE:-1}
+    restart: unless-stopped

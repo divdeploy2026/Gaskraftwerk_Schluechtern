@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faktencheck frankcube.de</title>
+<meta name="claude:search" content="Karteikasten für einen Faktencheck: jede Aussage einer Webseite zum geplanten Kraftwerk steht auf einer Karte mit Bewertung, Begründung, Belegen und Prüfraster. Man filtert, ergänzt Notizen, setzt die redaktionelle Bewertung und zeigt eine Auswahl als Präsentation, erst als Übersicht, dann eine Karte pro Folie.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="kopf">
+  <div class="kopf-in">
+    <div class="z1"><span class="rot">GASKRAFTWERK</span> SCHLÜCHTERN</div>
+    <div class="linie"></div>
+    <div class="z2">Faktencheck frankcube.de</div>
+  </div>
+</header>
+
+<nav class="leiste">
+  <div class="wrap leiste-in">
+    <button class="tab" data-view="karten" id="tab-karten">Karteikasten</button>
+    <button class="tab" data-view="export" id="tab-export">Export und Import</button>
+    <span class="raum"></span>
+    <span id="modus" class="modus"></span>
+  </div>
+</nav>
+
+<main class="wrap">
+  <section id="v-karten">
+    <div class="intro">
+      <p id="quelle-text"></p>
+      <p class="hinweis" id="hinweis-text"></p>
+    </div>
+    <div id="verteilung" class="verteilung" aria-label="Verteilung der Bewertungen"></div>
+
+    <div class="filter">
+      <input id="f-suche" type="search" placeholder="Suchen in Aussage, Begründung, Notizen …" aria-label="Suche">
+      <select id="f-bereich" aria-label="Themenbereich"></select>
+      <select id="f-bewertung" aria-label="Bewertung"></select>
+      <select id="f-status" aria-label="Status"></select>
+      <select id="f-seite" aria-label="Seite"></select>
+      <select id="f-arg" aria-label="Argumentation"></select>
+    </div>
+    <div class="auswahl">
+      <span id="anzahl"></span>
+      <button id="b-alle">Gefilterte auswählen</button>
+      <button id="b-keine">Auswahl leeren</button>
+      <select id="f-sets" aria-label="Gespeicherte Auswahl"></select>
+      <button id="b-set-speichern">Auswahl speichern</button>
+      <span class="raum"></span>
+      <button id="b-neu">Neuer Punkt</button>
+      <button id="b-praes" class="haupt">Präsentieren</button>
+    </div>
+    <div id="karten" class="karten"></div>
+  </section>
+
+  <section id="v-export" hidden>
+    <h2>Export und Import</h2>
+    <p>Der Arbeitsstand lässt sich als Markdown (zum Lesen und Weiterverarbeiten) oder als JSON (vollständige Sicherung) kopieren oder herunterladen. Ein JSON-Stand kann wieder eingelesen werden.</p>
+    <div class="knopfreihe">
+      <button id="b-md-kopie">Markdown kopieren</button>
+      <button id="b-md-laden">Markdown herunterladen</button>
+      <button id="b-json-kopie">JSON kopieren</button>
+      <button id="b-json-laden">JSON herunterladen</button>
+      <label class="datei">JSON einlesen <input id="i-import" type="file" accept=".json,application/json"></label>
+    </div>
+    <p id="export-meldung" class="meldung"></p>
+    <textarea id="export-text" rows="16" readonly aria-label="Exporttext"></textarea>
+  </section>
+</main>
+
+<div id="detail" class="schicht" hidden>
+  <div class="blatt" role="dialog" aria-modal="true" aria-labelledby="d-titel">
+    <div class="blatt-kopf">
+      <button id="d-zurueck" aria-label="Vorheriger Punkt">‹</button>
+      <h2 id="d-titel"></h2>
+      <button id="d-vor" aria-label="Nächster Punkt">›</button>
+      <span class="raum"></span>
+      <button id="d-zu" aria-label="Schließen">Schließen</button>
+    </div>
+    <div id="d-inhalt" class="blatt-inhalt"></div>
+  </div>
+</div>
+
+<div id="praes" class="praes" hidden>
+  <div class="praes-leiste">
+    <button id="p-zurueck" aria-label="Vorherige Folie">‹</button>
+    <span id="p-zahl"></span>
+    <button id="p-vor" aria-label="Nächste Folie">›</button>
+    <span class="raum"></span>
+    <label class="schalter"><input type="checkbox" id="p-belege" checked> Belege</label>
+    <label class="schalter"><input type="checkbox" id="p-raster" checked> Prüfraster</label>
+    <button id="p-druck">Drucken / PDF</button>
+    <button id="p-zu">Beenden</button>
+  </div>
+  <div id="p-folien" class="folien"></div>
+</div>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

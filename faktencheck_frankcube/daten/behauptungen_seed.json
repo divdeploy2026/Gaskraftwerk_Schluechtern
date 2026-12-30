@@ -1,0 +1,3650 @@
+{
+ "meta": {
+  "titel": "Faktencheck frankcube.de",
+  "quelle": "frankcube.de (Frank Cube UG, Argaman Group), Abzug vom 30.12.2026, Planungsstand laut Seite „Dezember 2026“",
+  "ablage": "quellen/Projektierer/Frank_Cube_UG_frankcube.de/versionen/2026-12-30/",
+  "erstellt": "2026-12-30T23:00:00+01:00",
+  "hinweis": "KI-Ersteinschätzung auf Grundlage der Quellen der BI. Arbeitsgrundlage, keine geprüfte Aussage. Freigabe nur durch die Redaktion."
+ },
+ "punkte": [
+  {
+   "seite": "Start",
+   "bereich": "Klima & Energie",
+   "standort": "beide",
+   "typ": "Werturteil",
+   "fiktion": null,
+   "aussage": "„Unser Konzept ist die beste Lösung für die Umwelt, die heute machbar ist: weniger CO₂ und weniger Schadstoffe als Strom aus dem Netz.“",
+   "fundstelle": "Start",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "irreführend",
+     "kurz": "Werturteil, keine prüfbare Tatsache. Der Vergleich setzt voraus, dass das Rechenzentrum in Birstein gebaut werden muss, und vergleicht nur mit einem Netzanschluss, der laut Seite gar nicht verfügbar ist.",
+     "begruendung": [
+      "„Beste Lösung“ ist eine Bewertung des Vorhabenträgers in eigener Sache.",
+      "Verglichen wird ein künftiges Konzept (60 % Wind, 35 % Gas) mit dem Netzmix 2025. Das Netz wird in den 15 Jahren Laufzeit sauberer, das Kraftwerk nicht, solange es Erdgas nutzt.",
+      "Die Alternative „kein Kraftwerk in Schlüchtern“ kommt im Vergleich nicht vor. Für Schlüchtern ist das die Vergleichsgröße: 188.000 t CO₂ pro Jahr zusätzlich vor Ort (Angabe der Planer laut Anzeige der Stadt 19.09.2026).",
+      "„Weniger Schadstoffe als Strom aus dem Netz“: Die Schadstoffe des Netzstroms entstehen woanders, die des Kraftwerks in Schlüchtern."
+     ],
+     "belege": [
+      "Anzeige der Stadt im BWWB 19.09.2026 „Der Anfang ist gemacht“ (Fragen und Antworten, quellen/stadt_anzeige_2026_09_19/)",
+      "Destatis, Pressemitteilung Nr. 073 vom 06.03.2026: https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/03/PD26_073_43312.html",
+      "Positionspapier der BI, Stand 11.11.2026"
+     ],
+     "fragen": [
+      "Liegt eine vollständige CO₂- und Schadstoffbilanz mit Annahmen vor?"
+     ],
+     "raster": {
+      "bi": {
+       "wert": "nicht zutreffend",
+       "text": "Keine Kritik der BI, sondern Selbstdarstellung."
+      },
+      "eigen": {
+       "wert": "früher anders",
+       "text": "Stadt 02.09.2026: CO₂-Einsparung > 25.000 t/Jahr; Anzeige 19.09.2026: 153.000 t/Jahr weniger als Netzbetrieb; Schaubild 9: 2.535.000 t. Drei verschiedene Einsparzahlen."
+      },
+      "wirklichkeit": {
+       "wert": "offen",
+       "relevanz": "relevant",
+       "text": "Nur als Systemvergleich unter eigenen Annahmen denkbar."
+      },
+      "argumentation": {
+       "wert": "Scheinargument",
+       "text": "Vergleichsmaßstab ist frei gewählt (Netz 2025 statt Netz 2030–2045, statt „kein Kraftwerk in Schlüchtern“)."
+      },
+      "weggelassen": [
+       "188.000 t CO₂ pro Jahr zusätzlich in Schlüchtern",
+       "Schadstoffe fallen künftig vor Ort an",
+       "Netz wird jedes Jahr sauberer"
+      ]
+     }
+    }
+   ],
+   "id": "P001",
+   "nr": 1,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/"
+  },
+  {
+   "seite": "Start",
+   "bereich": "Klima & Energie",
+   "standort": "beide",
+   "typ": "Zahl",
+   "fiktion": null,
+   "aussage": "„Der feste Netzanschluss kommt erst in rund 15 Jahren.“",
+   "fundstelle": "Start",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "unbelegt",
+     "kurz": "Keine Quelle genannt. Die 15 Jahre decken sich auffällig mit der Laufzeit in der Planungsrechnung (15 Jahre AfA und Finanzierung).",
+     "begruendung": [
+      "Weder Netzbetreiber noch Bundesnetzagentur werden zitiert.",
+      "Schaubild 3 vom 27.09.2026 nennt „Laufzeit 15 Jahre – Nutzungsdauer, AfA und Finanzierungslaufzeit“. Die Zahl ist also auch eine Annahme der Wirtschaftlichkeitsrechnung.",
+      "Stadt und BM sprachen im August/September 2026 von mindestens 30 Jahren Betrieb (GNZ 26.08.2026, PM 02.09.2026). Das passt nicht zu einer Brücke von 15 Jahren."
+     ],
+     "belege": [
+      "Schaubilder des Projektierers, „Frag doch mal die Stadt“, KuBe 27.09.2026 (Fotos der BI, quellen/roitman_schaubilder_2026_09_27/), Schaubild 3",
+      "GNZ 26.08.2026 „750 Mio. Kraftwerk“",
+      "PM Stadt 02.09.2026 „Win-Win-Situation“",
+      "GNZ 16.12.2026 „Investor hält an Birstein fest“ (indirekte Rede, kaum wörtliche Zitate)"
+     ],
+     "fragen": [
+      "Welcher Netzbetreiber hat welchen Anschlusstermin genannt? Schriftlich?"
+     ],
+     "raster": {
+      "bi": {
+       "wert": "nicht zutreffend",
+       "text": ""
+      },
+      "eigen": {
+       "wert": "früher anders",
+       "text": "Stadt und Presse sprachen von mindestens 30 Jahren Betrieb; der Projektierer rechnete intern schon am 27.09.2026 mit 15 Jahren."
+      },
+      "wirklichkeit": {
+       "wert": "offen",
+       "relevanz": "relevant",
+       "text": "Kein Beleg eines Netzbetreibers."
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": "Die Zahl trägt das ganze Konzept, wird aber nicht belegt."
+      },
+      "weggelassen": [
+       "Quelle für den Netzanschlusstermin",
+       "Warum ein Rechenzentrum dieser Größe an einen Standort ohne Netzanschluss gebaut wird"
+      ]
+     }
+    }
+   ],
+   "id": "P002",
+   "nr": 2,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/"
+  },
+  {
+   "seite": "Start",
+   "bereich": "Klima & Energie",
+   "standort": "beide",
+   "typ": "Zahl",
+   "fiktion": null,
+   "aussage": "„Das deutsche Netz war 2025 zu rund 41 % konventionell, davon rund 22 % Kohle.“",
+   "fundstelle": "Start",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "korrekt",
+     "kurz": "Stimmt mit Destatis überein: 41,4 % konventionell, 22,1 % Kohle, 58,6 % erneuerbar (eingespeister Strom 2025).",
+     "begruendung": [
+      "Destatis PM 073 vom 06.03.2026: konventionell 41,4 %, Kohle 22,1 %, Erdgas 16,1 %, erneuerbar 58,6 %.",
+      "Einordnung: Das ist ein Jahreswert für 2025. Für eine Anlage, die ab etwa 2030 laufen soll, ist der künftige Netzmix maßgeblich, und der Kohleausstieg ist bis spätestens 2038 gesetzlich festgelegt."
+     ],
+     "belege": [
+      "Destatis, Pressemitteilung Nr. 073 vom 06.03.2026: https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/03/PD26_073_43312.html"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "nicht zutreffend",
+       "text": ""
+      },
+      "eigen": {
+       "wert": "deckt sich",
+       "text": "Anzeige 19.09.2026: fossiler Anteil rund 40 %."
+      },
+      "wirklichkeit": {
+       "wert": "stimmt",
+       "relevanz": "wenig relevant",
+       "text": "Zahl korrekt; für eine Anlage ab 2030 ist der künftige Netzmix maßgeblich."
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": "Momentaufnahme 2025 wird als Vergleich über 15 Jahre benutzt."
+      },
+      "weggelassen": [
+       "Kohleausstieg bis spätestens 2038",
+       "Steigender Anteil Erneuerbarer im Netz"
+      ]
+     }
+    }
+   ],
+   "id": "P003",
+   "nr": 3,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/"
+  },
+  {
+   "seite": "Start",
+   "bereich": "Klima & Energie",
+   "standort": "beide",
+   "typ": "Zahl",
+   "fiktion": null,
+   "aussage": "„Unser Konzept: Rund 60 % Windkraft der Region, 5 % Windstrom, der sonst abgeregelt würde, höchstens 35 % Erdgas. Kohlestrom: null.“",
+   "fundstelle": "Start",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "Planwert, vertraglich nur für Birstein (Gasobergrenze) behauptet. Für Schlüchtern gibt es keine Bindung. Frühere Angaben lauteten anders.",
+     "begruendung": [
+      "Am 19.09.2026 hieß es: 60 % Erneuerbare, das Kraftwerk zu 80 % aus Brennstoffzellen, die Gasmotoren nur „circa 23 Tage pro Jahr“. Jetzt: Kraftwerk insgesamt höchstens 35 % des Strombedarfs.",
+      "Woher die „60 % Windkraft der Region“ kommen (welche Anlagen, welche Verträge), ist nicht belegt. Windkraft „der Region“ fließt ohnehin ins Netz; ein Rechenzentrum mit Netzanschluss könnte sie ebenso nutzen.",
+      "„Kohlestrom: null“ gilt nur, wenn kein Netzstrom bezogen wird. Gleichzeitig heißt es, das Rechenzentrum könne Strom aus dem Netz aufnehmen. Netzstrom enthält 2025 rund 22 % Kohle."
+     ],
+     "belege": [
+      "Anzeige der Stadt im BWWB 19.09.2026 „Der Anfang ist gemacht“ (Fragen und Antworten, quellen/stadt_anzeige_2026_09_19/)",
+      "frankcube.de, Abzug 30.12.2026, Rechenzentrum_Birstein (Gasobergrenze im städtebaulichen Vertrag)"
+     ],
+     "fragen": [
+      "Ist die 35-%-Grenze auch für Schlüchtern vertraglich vorgesehen?",
+      "Welche Windparks liefern die 60 %?"
+     ],
+     "raster": {
+      "bi": {
+       "wert": "nicht zutreffend",
+       "text": ""
+      },
+      "eigen": {
+       "wert": "früher anders",
+       "text": "19.09.2026: Kraftwerk zu 80 % Brennstoffzellen, Gasmotoren nur ca. 23 Tage/Jahr; fossiler Anteil für das RZ „rund 40 %“."
+      },
+      "wirklichkeit": {
+       "wert": "offen",
+       "relevanz": "relevant",
+       "text": "Planwert ohne Lieferverträge."
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": "„Kohlestrom null“ setzt voraus, dass nie Netzstrom bezogen wird, obwohl das Konzept Netzbezug vorsieht."
+      },
+      "weggelassen": [
+       "Welche Windparks liefern",
+       "Ob die 35-%-Grenze auch in Schlüchtern bindend wird"
+      ]
+     }
+    }
+   ],
+   "id": "P004",
+   "nr": 4,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/"
+  },
+  {
+   "seite": "Start",
+   "bereich": "Klima & Energie",
+   "standort": "beide",
+   "typ": "Behauptung",
+   "fiktion": null,
+   "aussage": "„Darum ist der Erdgasanteil auf höchstens 35 % begrenzt, und darum ist das Kraftwerk eine Brücke und keine Dauerlösung.“",
+   "fundstelle": "Start",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "widersprüchlich",
+     "kurz": "Widerspricht der Darstellung von Stadt und BM (Betrieb mindestens 30 Jahre, Gewerbesteuer 30 Jahre gesichert, Fernwärmenetz). Als Brücke für 15 Jahre fehlt die Grundlage für ein Fernwärmenetz.",
+     "begruendung": [
+      "GNZ 26.08.2026: Betrieb „mindestens 30 Jahre“. PM Stadt 02.09.2026: Gewerbesteuer „für 30 Jahre sichergestellt“.",
+      "Schaubild 3 (27.09.2026) und GNZ 16.12.2026: 15 Jahre bzw. Abschalten in 15 bis 20 Jahren.",
+      "Wer eine Brücke baut, kann keine dauerhaften Einnahmen und keine dauerhafte Wärmequelle versprechen. Das betrifft die Versprechen der Stadt."
+     ],
+     "belege": [
+      "GNZ 26.08.2026 „750 Mio. Kraftwerk“",
+      "PM Stadt 02.09.2026 „Win-Win-Situation“",
+      "Schaubilder des Projektierers, „Frag doch mal die Stadt“, KuBe 27.09.2026 (Fotos der BI, quellen/roitman_schaubilder_2026_09_27/), Schaubild 3",
+      "GNZ 16.12.2026 „Investor hält an Birstein fest“ (indirekte Rede, kaum wörtliche Zitate)"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "nicht zutreffend",
+       "text": ""
+      },
+      "eigen": {
+       "wert": "früher anders",
+       "text": "GNZ 26.08.2026: mindestens 30 Jahre; PM 02.09.2026: Gewerbesteuer 30 Jahre gesichert."
+      },
+      "wirklichkeit": {
+       "wert": "teilweise",
+       "relevanz": "relevant",
+       "text": "Eine Brücke von 15 Jahren ist plausibel, widerspricht aber den Versprechen der Stadt."
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": "„Offen gesagt“ suggeriert Ehrlichkeit, verschweigt aber, dass damit die 30-Jahres-Versprechen der Stadt hinfällig sind."
+      },
+      "weggelassen": [
+       "Folgen für Gewerbesteuer und Fernwärme",
+       "Was nach 15 Jahren mit Gebäude und Fläche passiert (Rückbau?)"
+      ]
+     }
+    }
+   ],
+   "id": "P005",
+   "nr": 5,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/"
+  },
+  {
+   "seite": "Start",
+   "bereich": "Luft & Gesundheit",
+   "standort": "beide",
+   "typ": "Behauptung",
+   "fiktion": null,
+   "aussage": "„Eine Anlage, die der Gesundheit von Menschen schadet, darf in Deutschland nicht gebaut werden. Geprüft wird, bevor gebaut wird.“",
+   "fundstelle": "Start",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "Rechtlich im Kern richtig (BImSchG: keine schädlichen Umwelteinwirkungen). Aber Genehmigung heißt: Grenzwerte eingehalten, nicht „keine Belastung“. Und geprüft ist bisher nichts.",
+     "begruendung": [
+      "§ 5 und § 6 BImSchG: Genehmigung nur, wenn schädliche Umwelteinwirkungen nicht hervorgerufen werden können. Maßstab sind Grenz- und Richtwerte (TA Luft, TA Lärm, 44. BImSchV).",
+      "Unterhalb der Grenzwerte gibt es trotzdem zusätzliche Belastung, etwa Stickoxide, Lärm und Verkehr in der Bauphase.",
+      "Gutachten liegen laut Seite selbst noch nicht vor."
+     ],
+     "belege": [
+      "BImSchG §§ 5, 6 (gesetze-im-internet.de)",
+      "frankcube.de, Abzug 30.12.2026, Faktencheck „Selbst nachprüfen“"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "nicht zutreffend",
+       "text": ""
+      },
+      "eigen": {
+       "wert": "deckt sich",
+       "text": "Stadt 19.09.2026: Grenzwerte müssen eingehalten werden."
+      },
+      "wirklichkeit": {
+       "wert": "teilweise",
+       "relevanz": "relevant",
+       "text": "Rechtlich richtig, praktisch heißt Genehmigung nur „unter Grenzwert“."
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": "Aus „darf nicht schaden“ wird „schadet nicht“, bevor es ein Gutachten gibt."
+      },
+      "weggelassen": [
+       "Zusatzbelastung unterhalb der Grenzwerte",
+       "Bauphase, Verkehr"
+      ]
+     }
+    }
+   ],
+   "id": "P006",
+   "nr": 6,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/"
+  },
+  {
+   "seite": "Kraftwerk Schlüchtern",
+   "bereich": "Betrieb & Laufzeit",
+   "standort": "Schlüchtern",
+   "typ": "Zahl",
+   "fiktion": null,
+   "aussage": "„Das Kraftwerk läuft nicht rund um die Uhr. Es läuft nur, wenn Windkraft, Solarstrom und Batteriespeicher nicht ausreichen. Nach heutiger Planung sind das etwa 35 % des Jahres.“",
+   "fundstelle": "Kraftwerk Schlüchtern",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "widersprüchlich",
+     "kurz": "Widerspricht den eigenen Schaubildern vom 27.09.2026 und der Anzeige der Stadt vom 19.09.2026. Brennstoffzellen sind Dauerläufer; nach den Wärmezahlen laufen sie rund zwei Drittel des Jahres.",
+     "begruendung": [
+      "Anzeige 19.09.2026: Brennstoffzellen liefern 80 % der Energie, nur die Gasmotoren laufen „circa 23 Tage pro Jahr“; Drei-Schicht-Betrieb, weil das Kraftwerk „permanent betreut“ werden muss.",
+      "Schaubild 2: Brennstoffzellen „gleichmäßiger, kontinuierlicher Wärmestrom“, ca. 220–240 GWh Wärme pro Jahr bei 38–42 MW. Rechnung: 230 GWh ÷ 40 MW ≈ 5.750 Stunden ≈ 66 % des Jahres.",
+      "Hochtemperatur-Brennstoffzellen (Bloom, SOFC) sind für den Dauerbetrieb gebaut und werden nicht täglich an- und abgefahren.",
+      "Mögliche Auflösung: 35 % bezieht sich auf den Anteil am Strombedarf des Rechenzentrums, nicht auf die Betriebszeit. Dann ist die Formulierung „35 % des Jahres“ falsch."
+     ],
+     "belege": [
+      "Anzeige der Stadt im BWWB 19.09.2026 „Der Anfang ist gemacht“ (Fragen und Antworten, quellen/stadt_anzeige_2026_09_19/)",
+      "Schaubilder des Projektierers, „Frag doch mal die Stadt“, KuBe 27.09.2026 (Fotos der BI, quellen/roitman_schaubilder_2026_09_27/), Schaubild 2",
+      "Hersteller-Datenblatt Bloom Energy (Dauerbetrieb)"
+     ],
+     "fragen": [
+      "Was genau bedeuten die 35 %: Betriebsstunden, Volllaststunden oder Anteil am Strombedarf?"
+     ],
+     "raster": {
+      "bi": {
+       "wert": "nicht zutreffend",
+       "text": ""
+      },
+      "eigen": {
+       "wert": "früher anders",
+       "text": "19.09.2026: Brennstoffzellen 80 %, Gasmotoren nur ca. 23 Tage/Jahr, Drei-Schicht-Betrieb „permanent betreut“. Schaubild 2: Brennstoffzellen-Wärme ≈ 5.750 h/Jahr."
+      },
+      "wirklichkeit": {
+       "wert": "stimmt nicht",
+       "relevanz": "relevant",
+       "text": "Nach den eigenen Unterlagen laufen die Brennstoffzellen den Großteil des Jahres."
+      },
+      "argumentation": {
+       "wert": "Scheinargument",
+       "text": "Eine kleine Prozentzahl lässt Abgase, Lärm und CO₂ klein wirken."
+      },
+      "weggelassen": [
+       "Was die 35 % genau meinen",
+       "Dauerbetrieb der Brennstoffzellen",
+       "Dachlüfter laufen mit"
+      ]
+     }
+    }
+   ],
+   "id": "P007",
+   "nr": 7,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/kraftwerk-schluechtern"
+  },
+  {
+   "seite": "Kraftwerk Schlüchtern",
+   "bereich": "Wasser",
+   "standort": "Schlüchtern",
+   "typ": "Zahl",
+   "fiktion": null,
+   "aussage": "„Nach heutigem Stand höchstens 3.000 m³ Wasser pro Jahr.“",
+   "fundstelle": "Kraftwerk Schlüchtern",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "Planwert ohne Herleitung, der sich seit September mehrfach geändert hat. Die eigene Spitzenkühlung braucht laut Schaubild bis 430 m³ pro Tag.",
+     "begruendung": [
+      "19.09.2026: einmalig ca. 35 m³, danach „kein weiteres Wasser“, sogar 15 m³/h Überschuss.",
+      "27.09.2026, Schaubild 8: Spitzenkühlung bis ca. 430 m³/Tag; Brennstoffzellen „erzeugen“ ca. 2.300 m³/Tag.",
+      "30.12.2026: höchstens 3.000 m³ im Jahr. Das wären rechnerisch 7 Spitzentage, wenn die Brennstoffzellen kein Wasser beisteuern.",
+      "Die Zahl ist nicht vertraglich gesichert (anders als die 10.000 m³ in Birstein)."
+     ],
+     "belege": [
+      "Anzeige der Stadt im BWWB 19.09.2026 „Der Anfang ist gemacht“ (Fragen und Antworten, quellen/stadt_anzeige_2026_09_19/)",
+      "Schaubilder des Projektierers, „Frag doch mal die Stadt“, KuBe 27.09.2026 (Fotos der BI, quellen/roitman_schaubilder_2026_09_27/), Schaubild 8"
+     ],
+     "fragen": [
+      "Wie setzen sich die 3.000 m³ zusammen? Wird die Obergrenze vertraglich zugesagt?"
+     ],
+     "raster": {
+      "bi": {
+       "wert": "nicht zutreffend",
+       "text": ""
+      },
+      "eigen": {
+       "wert": "früher anders",
+       "text": "19.09.2026: nach Erstbefüllung kein Wasser; 27.09.2026: bis 430 m³/Tag an Spitzentagen."
+      },
+      "wirklichkeit": {
+       "wert": "offen",
+       "relevanz": "relevant",
+       "text": "Planwert, der sich zweimal geändert hat."
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": "Kleine Jahreszahl ohne Herleitung."
+      },
+      "weggelassen": [
+       "Tagesspitzen",
+       "Keine vertragliche Obergrenze für Schlüchtern"
+      ]
+     }
+    }
+   ],
+   "id": "P008",
+   "nr": 8,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/kraftwerk-schluechtern"
+  },
+  {
+   "seite": "Kraftwerk Schlüchtern",
+   "bereich": "Wasser",
+   "standort": "Schlüchtern",
+   "typ": "Behauptung",
+   "fiktion": null,
+   "aussage": "„Luftkühlung und geschlossener Kreislauf. Keine Kühltürme.“",
+   "fundstelle": "Kraftwerk Schlüchtern",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "korrekt",
+     "kurz": "Deckt sich mit den Unterlagen des Projektierers (Trockenkühlung). Einschränkung: An heißen Tagen ist eine Feuchtezuschaltung vorgesehen.",
+     "begruendung": [
+      "Schaubild 8: Trockenkühlung im Normalbetrieb, an Spitzentagen „optionale Feuchtezuschaltung (adiabatische Unterstützung)“.",
+      "Selbstkritik der BI: Das Positionspapier vom 11.11.2026 (S. 6) spricht von Kühltürmen. Das deckt sich nicht mit den Plänen und sollte korrigiert werden."
+     ],
+     "belege": [
+      "Schaubilder des Projektierers, „Frag doch mal die Stadt“, KuBe 27.09.2026 (Fotos der BI, quellen/roitman_schaubilder_2026_09_27/), Schaubild 8",
+      "Positionspapier der BI, Stand 11.11.2026, S. 6"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "nicht zutreffend",
+       "text": ""
+      },
+      "eigen": {
+       "wert": "deckt sich",
+       "text": "Schaubild 8: Trockenkühlung."
+      },
+      "wirklichkeit": {
+       "wert": "stimmt",
+       "relevanz": "relevant",
+       "text": "Keine Kühltürme geplant."
+      },
+      "argumentation": {
+       "wert": "sauber",
+       "text": ""
+      },
+      "weggelassen": [
+       "Feuchtezuschaltung an heißen Tagen"
+      ]
+     }
+    }
+   ],
+   "id": "P009",
+   "nr": 9,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/kraftwerk-schluechtern"
+  },
+  {
+   "seite": "Kraftwerk Schlüchtern",
+   "bereich": "Geld & Gewerbesteuer",
+   "standort": "Schlüchtern",
+   "typ": "Zahl",
+   "fiktion": null,
+   "aussage": "„Kaufpreis rund 6 Mio. € über Bodenrichtwert, rund das Fünffache.“",
+   "fundstelle": "Kraftwerk Schlüchtern",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "unbelegt",
+     "kurz": "In keinem veröffentlichten Protokoll beziffert. Verkäuferin ist die Hessische Landgesellschaft (HLG), nicht die Stadt. Der Verkauf ist nicht beschlossen.",
+     "begruendung": [
+      "Amtsblatt 50/2026: Der Kaufvertrag wurde am 03.12.2026 nichtöffentlich beraten; die Beschlussvorlage wurde am 14.12.2026 zurückgezogen, neue Beratung am 25.01.2027.",
+      "Verkäuferin ist die HLG im Rahmen einer Bodenbevorratungsvereinbarung. Wie viel davon nach Abzug der Kosten bei der Stadt ankommt, ist nicht öffentlich.",
+      "Eigene Rechnung (unsicher): „6 Mio. über Bodenrichtwert“ und „das Fünffache“ ergeben einen Bodenwert von rund 1,5 Mio. € und einen Kaufpreis von rund 7,5 Mio. €, auf 26.553 m² etwa 280 €/m². Auf welche Fläche sich die Angabe bezieht, sagt die Seite nicht.",
+      "Kaufpreis und Grunderwerbsteuer werden ggf. erst fällig, wenn alle Vorbehalte erfüllt sind (BImSchG-Genehmigung, Bebauungsplan bis 30.06.2028)."
+     ],
+     "belege": [
+      "Amtsblatt 50/2026, S. 2–5 (HFA 03.12.2026, geänderter Beschlusstext Grundstücksverkauf) und S. 13 (Stavo 14.12.2026: Vorlage zurückgezogen, neu am 25.01.2027)",
+      "Bodenrichtwerte: BORIS Hessen (noch abzugleichen)"
+     ],
+     "fragen": [
+      "Wie hoch ist der Bodenrichtwert für das Gewerbegebiet Landwehr/Reitstück?",
+      "Wann wird der Kaufpreis fällig, und was erhält die Stadt nach Abrechnung mit der HLG?"
+     ],
+     "raster": {
+      "bi": {
+       "wert": "nicht zutreffend",
+       "text": ""
+      },
+      "eigen": {
+       "wert": "keine",
+       "text": "Bisher nirgends beziffert."
+      },
+      "wirklichkeit": {
+       "wert": "offen",
+       "relevanz": "relevant",
+       "text": "Nicht öffentlich belegt; Verkäuferin ist die HLG."
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": "Hohe Zahl ohne Bezugsgröße (Fläche, Richtwert, Fälligkeit)."
+      },
+      "weggelassen": [
+       "Verkauf ist nicht beschlossen",
+       "Fälligkeit erst nach Genehmigung",
+       "Was nach Abrechnung mit der HLG bei der Stadt bleibt"
+      ]
+     }
+    }
+   ],
+   "id": "P010",
+   "nr": 10,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/kraftwerk-schluechtern"
+  },
+  {
+   "seite": "Kraftwerk Schlüchtern",
+   "bereich": "Geld & Gewerbesteuer",
+   "standort": "Schlüchtern",
+   "typ": "Zusage",
+   "fiktion": null,
+   "aussage": "„Wir garantieren der Stadt Schlüchtern für 15 Jahre Nettoeinnahmen aus dem Kraftwerk von mindestens 1 Mio. € pro Jahr. Fallen sie geringer aus, gleichen wir die Differenz über einen Zusatzkaufpreis für das Grundstück aus.“",
+   "fundstelle": "Kraftwerk Schlüchtern",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "unbelegt",
+     "kurz": "Steht nicht im veröffentlichten Beschlusstext vom 03.12.2026. Eine Garantie der Frank Cube UG (Stammkapital einer UG) hätte zudem nur begrenzten Wert ohne Sicherheit.",
+     "begruendung": [
+      "Der geänderte Beschlusstext (Amtsblatt 50/2026) nennt Machbarkeitsstudie bis 30.06.2027, Bebauungsplan bis 30.06.2028, BImSchG-Antrag bis 01.10.2028, Umsiedlung der Container, Planungskostenvertrag. Eine Einnahmegarantie kommt nicht vor.",
+      "Ob sie im nichtöffentlichen Vertragsentwurf steht, ist offen.",
+      "Wer garantiert? Die Frank Cube UG (haftungsbeschränkt) oder eine Muttergesellschaft? Ohne Bürgschaft oder Sicherheit ist eine Garantie einer kleinen Projektgesellschaft wenig wert.",
+      "1 Mio. € netto liegt unter den bisher genannten Zahlen (3,5 Mio. brutto, 1,6 Mio. nach Umlagen). Die Garantie zeigt, welches Minimum der Projektierer selbst für sicher hält."
+     ],
+     "belege": [
+      "Amtsblatt 50/2026, S. 2–5 (HFA 03.12.2026, geänderter Beschlusstext Grundstücksverkauf) und S. 13 (Stavo 14.12.2026: Vorlage zurückgezogen, neu am 25.01.2027)",
+      "Schaubilder des Projektierers, „Frag doch mal die Stadt“, KuBe 27.09.2026 (Fotos der BI, quellen/roitman_schaubilder_2026_09_27/), Schaubild 3",
+      "quellen/vorsprung_2026_09_10_bbb_neuroth_zerlegt_plaene.md (GmbHs mit je ≤ 25.000 € Stammkapital)"
+     ],
+     "fragen": [
+      "Steht die Garantie im Vertragsentwurf? Wer haftet, mit welcher Sicherheit?"
+     ],
+     "raster": {
+      "bi": {
+       "wert": "nicht zutreffend",
+       "text": ""
+      },
+      "eigen": {
+       "wert": "keine",
+       "text": "Bis Dezember 2026 nicht öffentlich genannt; nicht im Beschlusstext 03.12.2026."
+      },
+      "wirklichkeit": {
+       "wert": "offen",
+       "relevanz": "relevant",
+       "text": "Ob die Garantie existiert und wer haftet, ist offen."
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": "Eine Garantie einer UG ohne Sicherheit wird als feste Einnahme verkauft."
+      },
+      "weggelassen": [
+       "Haftungsmasse der Frank Cube UG",
+       "Fehlen im Beschlusstext",
+       "Dass 1 Mio. weit unter den früher versprochenen 3,5 Mio. liegt"
+      ]
+     }
+    }
+   ],
+   "id": "P011",
+   "nr": 11,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/kraftwerk-schluechtern"
+  },
+  {
+   "seite": "Kraftwerk Schlüchtern",
+   "bereich": "Arbeitsplätze",
+   "standort": "Schlüchtern",
+   "typ": "Zahl",
+   "fiktion": null,
+   "aussage": "„50 bis 60 Arbeitsplätze.“",
+   "fundstelle": "Kraftwerk Schlüchtern",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "unbelegt",
+     "kurz": "Planwert ohne Betreiber. Früher hieß es „circa 60“ im Drei-Schicht-Betrieb, was zu einem Kraftwerk passt, das dauerhaft läuft, nicht zu „35 % des Jahres“.",
+     "begruendung": [
+      "Anzeige 19.09.2026: circa 60 Arbeitsplätze, Drei-Schicht-Betrieb mit je 20 Kräften. Rede BM 07.09.2026: „etwa 60“.",
+      "Einen Betreiber, der diese Stellen schafft, gibt es nicht.",
+      "Ob die Stellen am Ort entstehen oder ferngesteuert gearbeitet wird, ist offen."
+     ],
+     "belege": [
+      "Anzeige der Stadt im BWWB 19.09.2026 „Der Anfang ist gemacht“ (Fragen und Antworten, quellen/stadt_anzeige_2026_09_19/)",
+      "Redemanuskript BM Möller, Stavo 07.09.2026 (ob wörtlich gehalten, unbelegt)"
+     ],
+     "fragen": [
+      "Wer ist Arbeitgeber? Wie viele Stellen bei ferngesteuertem Betrieb?"
+     ],
+     "raster": {
+      "bi": {
+       "wert": "nicht zutreffend",
+       "text": ""
+      },
+      "eigen": {
+       "wert": "deckt sich",
+       "text": "Rede BM 07.09.2026 und Anzeige 19.09.2026: ca. 60."
+      },
+      "wirklichkeit": {
+       "wert": "offen",
+       "relevanz": "relevant",
+       "text": "Ohne Betreiber nicht belegbar."
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": "Drei-Schicht-Betrieb passt nicht zu „läuft 35 % des Jahres“."
+      },
+      "weggelassen": [
+       "Wer Arbeitgeber ist"
+      ]
+     }
+    }
+   ],
+   "id": "P012",
+   "nr": 12,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/kraftwerk-schluechtern"
+  },
+  {
+   "seite": "Kraftwerk Schlüchtern",
+   "bereich": "Standort & Stadtbild",
+   "standort": "Schlüchtern",
+   "typ": "Behauptung",
+   "fiktion": null,
+   "aussage": "„Ursprünglich war das Kraftwerk in Birstein vorgesehen. Aus Umweltgründen wird Schlüchtern bevorzugt, weil der Standort näher an den bestehenden Gasleitungen liegt.“",
+   "fundstelle": "Kraftwerk Schlüchtern",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "Die Nähe zur Gasleitung ist plausibel. Sie ist aber vor allem ein Kostengrund. Laut GNZ 16.12.2026 ist Schlüchtern auch nicht der einzige mögliche Standort.",
+     "begruendung": [
+      "Gasleitung als Standortvorteil: nach Einschätzung der BI nachvollziehbar.",
+      "„Umweltgründe“: Die Umweltfolgen (Abgase, Lärm, Wärme) fallen dann in Schlüchtern an statt in Birstein. Für Schlüchtern ist das kein Umweltvorteil.",
+      "GNZ 16.12.2026, Roitman wörtlich: „Wenn es dort nicht klappt, kommt das Kraftwerk an einen anderen Ort.“"
+     ],
+     "belege": [
+      "GNZ 16.12.2026 „Investor hält an Birstein fest“ (indirekte Rede, kaum wörtliche Zitate)"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "teilweise",
+       "text": "BI (Positionspapier S. 2): Standortwechsel wegen Bürgerprotesten in Birstein und fehlender Gasinfrastruktur."
+      },
+      "eigen": {
+       "wert": "deckt sich",
+       "text": "Gasleitung als Grund wurde auch früher genannt."
+      },
+      "wirklichkeit": {
+       "wert": "teilweise",
+       "relevanz": "relevant",
+       "text": "Gasleitung plausibel; „Umweltgründe“ nicht."
+      },
+      "argumentation": {
+       "wert": "Scheinargument",
+       "text": "Ein Kostenvorteil wird als Umweltvorteil verkauft."
+      },
+      "weggelassen": [
+       "Bürgerproteste in Birstein",
+       "Für Schlüchtern entsteht die Umweltlast erst"
+      ]
+     }
+    }
+   ],
+   "id": "P013",
+   "nr": 13,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/kraftwerk-schluechtern"
+  },
+  {
+   "seite": "Kraftwerk Schlüchtern",
+   "bereich": "Technik",
+   "standort": "Schlüchtern",
+   "typ": "Behauptung",
+   "fiktion": null,
+   "aussage": "„Brennstoffzellen erzeugen Strom elektrochemisch, ohne Verbrennung.“",
+   "fundstelle": "Kraftwerk Schlüchtern",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "Technisch richtig. Aber auch ohne Flamme entsteht aus Erdgas CO₂, bei Bloom-Zellen etwa 0,3 bis 0,4 t je MWh Strom.",
+     "begruendung": [
+      "Hochtemperatur-Brennstoffzellen reformieren Erdgas intern zu Wasserstoff und CO. Das Abgas enthält CO₂ in ähnlicher Größenordnung wie ein modernes Gaskraftwerk.",
+      "„Ohne Verbrennung“ bedeutet vor allem: weniger Stickoxide. Es bedeutet nicht: klimaneutral."
+     ],
+     "belege": [
+      "Bloom Energy, Datenblatt (CO₂ je MWh)",
+      "BI-Nachrechnung CO₂, Projektnotiz 12.11.2026"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "nicht zutreffend",
+       "text": ""
+      },
+      "eigen": {
+       "wert": "früher anders",
+       "text": "19.09.2026: Gas wird in den Zellen „zu Wasserstoff reformiert“ (technisch ungenau)."
+      },
+      "wirklichkeit": {
+       "wert": "stimmt",
+       "relevanz": "wenig relevant",
+       "text": "Richtig, aber CO₂ entsteht trotzdem."
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": "„Ohne Verbrennung“ klingt sauber."
+      },
+      "weggelassen": [
+       "CO₂ je MWh ähnlich wie Gaskraftwerk"
+      ]
+     }
+    }
+   ],
+   "id": "P014",
+   "nr": 14,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/kraftwerk-schluechtern"
+  },
+  {
+   "seite": "Kraftwerk Schlüchtern",
+   "bereich": "Wasserstoff",
+   "standort": "Schlüchtern",
+   "typ": "Behauptung",
+   "fiktion": null,
+   "aussage": "„Sobald Wasserstoff wirtschaftlich verfügbar ist, kommt er aus dem neuen Wasserstoff-Kernnetz. Blauer Wasserstoff wird nicht vor Ort hergestellt. Sein CO₂ wird bei der Herstellung abgeschieden und unterirdisch gespeichert.“",
+   "fundstelle": "Kraftwerk Schlüchtern",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "Ob und wann Schlüchtern ans Wasserstoff-Kernnetz kommt, ist nicht belegt. Blauer Wasserstoff ist nicht CO₂-frei: Abscheidung erfasst nicht alles, dazu kommen Methanverluste bei der Förderung.",
+     "begruendung": [
+      "Früher hieß es: Umstellung „nach vier Jahren“ bzw. „ab Mitte der 2030er“ (Anzeige 19.09.2026). Jetzt: „sobald wirtschaftlich verfügbar“, also ohne Termin.",
+      "Kernnetz-Anbindung Schlüchtern: in den genehmigten Kernnetz-Karten zu prüfen (Bundesnetzagentur).",
+      "CO₂-Speicherung: in Deutschland bisher kaum genehmigt; die BI hält sie im Positionspapier für unrealistisch.",
+      "Bis zur Umstellung läuft das Kraftwerk mit Erdgas, also unter Umständen die gesamten 15 Jahre."
+     ],
+     "belege": [
+      "Anzeige der Stadt im BWWB 19.09.2026 „Der Anfang ist gemacht“ (Fragen und Antworten, quellen/stadt_anzeige_2026_09_19/)",
+      "GNZ 16.12.2026 „Investor hält an Birstein fest“ (indirekte Rede, kaum wörtliche Zitate)",
+      "Positionspapier der BI, Stand 11.11.2026, S. 3–4",
+      "Bundesnetzagentur, Wasserstoff-Kernnetz: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Wasserstoff/Kernnetz/start.html"
+     ],
+     "fragen": [
+      "Gibt es eine konkrete Kernnetz-Leitung bis Schlüchtern, mit Jahr?"
+     ],
+     "raster": {
+      "bi": {
+       "wert": "ja",
+       "text": "BI: blauer Wasserstoff nicht CO₂-frei, CCS unrealistisch (Positionspapier S. 3–4)."
+      },
+      "eigen": {
+       "wert": "früher anders",
+       "text": "19.09.2026: Umstellung ab Mitte der 2030er bzw. „nach vier Jahren“; jetzt ohne Termin."
+      },
+      "wirklichkeit": {
+       "wert": "offen",
+       "relevanz": "relevant",
+       "text": "Kernnetz-Anbindung nicht belegt."
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": "Zukunftsversprechen ohne Termin."
+      },
+      "weggelassen": [
+       "Ob Schlüchtern ans Kernnetz kommt",
+       "Vorkettenemissionen blauer Wasserstoff"
+      ]
+     }
+    }
+   ],
+   "id": "P015",
+   "nr": 15,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/kraftwerk-schluechtern"
+  },
+  {
+   "seite": "Kraftwerk Schlüchtern",
+   "bereich": "Luft & Gesundheit",
+   "standort": "Schlüchtern",
+   "typ": "Behauptung",
+   "fiktion": null,
+   "aussage": "„Aus dem Kraftwerk kommen vor allem CO₂ und Wasserdampf sowie geringe Mengen Stickoxide. Sie bleiben auf einem Niveau, das den Menschen in Schlüchtern nicht schadet.“",
+   "fundstelle": "Kraftwerk Schlüchtern",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "unbelegt",
+     "kurz": "Vorwegnahme eines Gutachtens, das es nicht gibt. Die Seite sagt selbst: Die genauen Emissionswerte liegen erst vor, wenn die Anlage im Detail geplant ist.",
+     "begruendung": [
+      "Gasmotoren stoßen neben NOx auch Kohlenmonoxid, Formaldehyd und unverbranntes Methan aus.",
+      "Schaubild 7 (27.09.2026): „Heute gezeigte Werte sind Planungswerte; verbindlich werden sie mit Herstellerdaten, Gutachten und Genehmigungsunterlagen.“",
+      "Die Tallage (Kinzigtal, Inversionswetterlagen) muss die Ausbreitungsrechnung zeigen."
+     ],
+     "belege": [
+      "Schaubilder des Projektierers, „Frag doch mal die Stadt“, KuBe 27.09.2026 (Fotos der BI, quellen/roitman_schaubilder_2026_09_27/), Schaubild 7",
+      "frankcube.de, Abzug 30.12.2026, Kraftwerk_Schluechtern („Die genauen Emissionswerte liegen vor, sobald …“)"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "nicht zutreffend",
+       "text": ""
+      },
+      "eigen": {
+       "wert": "deckt sich",
+       "text": "Stadt 19.09.2026: Luftkurort „laut Planer nicht gefährdet“, Ausstoß „wird sich durch den Prüfauftrag zeigen“."
+      },
+      "wirklichkeit": {
+       "wert": "offen",
+       "relevanz": "relevant",
+       "text": "Ohne Ausbreitungsrechnung nicht beurteilbar."
+      },
+      "argumentation": {
+       "wert": "Scheinargument",
+       "text": "Ergebnis eines Gutachtens wird vorweggenommen."
+      },
+      "weggelassen": [
+       "CO, Formaldehyd, Methan aus Gasmotoren",
+       "Tallage und Inversion"
+      ]
+     }
+    }
+   ],
+   "id": "P016",
+   "nr": 16,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/kraftwerk-schluechtern"
+  },
+  {
+   "seite": "Kraftwerk Schlüchtern",
+   "bereich": "Sicherheit",
+   "standort": "Schlüchtern",
+   "typ": "Behauptung",
+   "fiktion": null,
+   "aussage": "„Vor Ort sind keine Brennstofflager und keine Brennstofftanks geplant. Erdgas und Wasserstoff kommen ausschließlich per Leitung. Für die Abgasreinigung ist ein Tank mit Harnstofflösung (AdBlue) vorgesehen.“",
+   "fundstelle": "Kraftwerk Schlüchtern",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "Deckt sich mit der Anzeige vom 19.09.2026 (keine Gas- oder Wasserstofftanks). Das Schaubild vom 27.09.2026 zeigt allerdings mehrere Tanks. Verbindlich wird es erst im Genehmigungsantrag.",
+     "begruendung": [
+      "Anzeige 19.09.2026: „weder Gas- noch Wasserstofftanks vorgesehen“.",
+      "Schaubild 4: Gebäude mit einem Schornstein und mehreren Tanks (Zweck nicht beschriftet).",
+      "Im Positionspapier spricht die BI von „großen Mengen hochgiftigen Ammoniaks“. Wenn Harnstofflösung geplant ist, sollte die BI das anpassen."
+     ],
+     "belege": [
+      "Anzeige der Stadt im BWWB 19.09.2026 „Der Anfang ist gemacht“ (Fragen und Antworten, quellen/stadt_anzeige_2026_09_19/)",
+      "Schaubilder des Projektierers, „Frag doch mal die Stadt“, KuBe 27.09.2026 (Fotos der BI, quellen/roitman_schaubilder_2026_09_27/), Schaubild 4",
+      "Positionspapier der BI, Stand 11.11.2026, S. 5"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "ja",
+       "text": "BI: große Mengen Ammoniak, Wasserstoff explosiv (Positionspapier S. 5)."
+      },
+      "eigen": {
+       "wert": "deckt sich",
+       "text": "19.09.2026: keine Gas- oder Wasserstofftanks."
+      },
+      "wirklichkeit": {
+       "wert": "teilweise",
+       "relevanz": "relevant",
+       "text": "Planstand; Schaubild 4 zeigt Tanks."
+      },
+      "argumentation": {
+       "wert": "sauber",
+       "text": ""
+      },
+      "weggelassen": [
+       "Was die Tanks auf Schaubild 4 sind"
+      ]
+     }
+    }
+   ],
+   "id": "P017",
+   "nr": 17,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/kraftwerk-schluechtern"
+  },
+  {
+   "seite": "Kraftwerk Schlüchtern",
+   "bereich": "Verfahren & Transparenz",
+   "standort": "Schlüchtern",
+   "typ": "Zeitplan",
+   "fiktion": null,
+   "aussage": "„Die nächsten zehn Monate: Reservierung der Gasversorgung, Machbarkeitsstudie, Änderung des Bebauungsplans laufen parallel. Danach Genehmigungsverfahren nach BImSchG.“",
+   "fundstelle": "Kraftwerk Schlüchtern",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "Weicht vom städtischen Beschlussentwurf ab: Machbarkeitsstudie bis 30.06.2027, Bebauungsplan bis 30.06.2028, BImSchG-Antrag bis 01.10.2028. Die Zeitpläne wurden schon mehrfach verschoben.",
+     "begruendung": [
+      "Amtsblatt 50/2026: Fristen 30.06.2027 / 30.06.2028 / 01.10.2028.",
+      "Schaubild 6 (27.09.2026): Machbarkeitsstudie Q4 2026, Genehmigung Q3/Q4 2027.",
+      "Osthessen-News 27.08.2026 (BM): Gutachten bis zur Kaufentscheidung im 4. Quartal 2026. Rede 07.09.2026: Planungsabschluss Ende 2027."
+     ],
+     "belege": [
+      "Amtsblatt 50/2026, S. 2–5 (HFA 03.12.2026, geänderter Beschlusstext Grundstücksverkauf) und S. 13 (Stavo 14.12.2026: Vorlage zurückgezogen, neu am 25.01.2027)",
+      "Schaubilder des Projektierers, „Frag doch mal die Stadt“, KuBe 27.09.2026 (Fotos der BI, quellen/roitman_schaubilder_2026_09_27/), Schaubild 6",
+      "Redemanuskript BM Möller, Stavo 07.09.2026 (ob wörtlich gehalten, unbelegt)"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "nicht zutreffend",
+       "text": ""
+      },
+      "eigen": {
+       "wert": "früher anders",
+       "text": "Q4 2026 Kaufentscheidung (GNZ 26.08.2026), Machbarkeitsstudie Q4 2026 (Schaubild 6), Planungsabschluss Ende 2027 (Rede)."
+      },
+      "wirklichkeit": {
+       "wert": "teilweise",
+       "relevanz": "relevant",
+       "text": "Städtische Fristen reichen bis Oktober 2028."
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": "Zeitplan wirkt zügig, Verschiebungen werden nicht erwähnt."
+      },
+      "weggelassen": [
+       "Bisherige Verschiebungen",
+       "Fristen im Beschlussentwurf"
+      ]
+     }
+    }
+   ],
+   "id": "P018",
+   "nr": 18,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/kraftwerk-schluechtern"
+  },
+  {
+   "seite": "Kraftwerk Schlüchtern",
+   "bereich": "Luft & Gesundheit",
+   "standort": "Schlüchtern",
+   "typ": "Zusage",
+   "fiktion": null,
+   "aussage": "„Zusage: Die Vorgaben für den Luftkurort werden eingehalten. Gemessen werden dafür Stickstoffdioxid, Feinstaub, Ruß und Grobstaub. Prädikate wie „Luftkurort“ überprüft das Regierungspräsidium Kassel regelmäßig, spätestens alle zehn Jahre.“",
+   "fundstelle": "Kraftwerk Schlüchtern",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "Verfahren richtig beschrieben: In Hessen erkennt das Land über das RP Kassel an, befristet auf in der Regel zehn Jahre. Die Zusage selbst ist ohne Gutachten nicht prüfbar, und der Luftkurort hängt auch an Landschaft und Erholungswert, nicht nur an Messwerten.",
+     "begruendung": [
+      "Kurort-Verordnung Hessen § 3: Antrag beim RP Kassel, Befristung in der Regel zehn Jahre, Prüfung vor Ablauf.",
+      "Die Messgrößen stammen aus den Begriffsbestimmungen des Heilbäderverbands (Luftqualität). Dazu kommen Anforderungen an Klima, Landschaft und Erholung.",
+      "Ein Großkraftwerk mit 60-m-Schornsteinen kann das Erscheinungsbild als Erholungsort beeinträchtigen, auch wenn alle Messwerte eingehalten werden (Einschätzung der BI)."
+     ],
+     "belege": [
+      "Hessische Verordnung über die Anerkennung von Kurorten (RP Kassel), § 3: https://rp-kassel.hessen.de/sites/rp-kassel.hessen.de/files/2022-06/rechtsverordnung_0_1.pdf",
+      "Begriffsbestimmungen Heilbäderverband, Stand 11/2017 (RP Kassel)"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "teilweise",
+       "text": "BI: Kraftwerk widerspricht dem Leitbild Luftkurort (Positionspapier S. 2 und 6), nicht: Prädikat fällt automatisch weg."
+      },
+      "eigen": {
+       "wert": "deckt sich",
+       "text": "Stadt 19.09.2026: Zertifikat „laut Planer nicht gefährdet“."
+      },
+      "wirklichkeit": {
+       "wert": "teilweise",
+       "relevanz": "relevant",
+       "text": "Verfahren richtig beschrieben, Zusage ungeprüft."
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": "Luftkurort wird auf Messwerte reduziert."
+      },
+      "weggelassen": [
+       "Landschaftsbild, Erholung, Image"
+      ]
+     }
+    }
+   ],
+   "id": "P019",
+   "nr": 19,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/kraftwerk-schluechtern"
+  },
+  {
+   "seite": "Kraftwerk Schlüchtern",
+   "bereich": "Verfahren & Transparenz",
+   "standort": "Schlüchtern",
+   "typ": "Behauptung",
+   "fiktion": null,
+   "aussage": "„Gleich zu Beginn gab es in Schlüchtern zwei Informationsveranstaltungen mit offenen Fragerunden.“",
+   "fundstelle": "Kraftwerk Schlüchtern",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "irreführend",
+     "kurz": "Die zwei Abende (08./09.09.2026, Café Fabrice, je höchstens 60 Plätze) fanden erst nach dem Prüfauftrag der Stadtverordneten am 07.09.2026 statt. Verhandelt wurde seit etwa April/Mai 2026 ohne Öffentlichkeit.",
+     "begruendung": [
+      "Verhandlungen BM/Projektierer ab ca. April/Mai 2026; Fraktionen erhielten die Vorlage am 13.08.2026; öffentlich ab 25./26.08.2026.",
+      "Stavo 07.09.2026: Prüfauftrag (19:7:4). Die „Bürgerdialoge“ folgten am 08./09.09.2026.",
+      "„Gleich zu Beginn“ stimmt also nur für den öffentlichen Teil, nicht für das Vorhaben."
+     ],
+     "belege": [
+      "Amtsblatt 40/2026, S. 20–23 (Stavo 07.09.2026, Beschlusspunkte 1–10)",
+      "Redemanuskript BM Möller, Stavo 07.09.2026 (ob wörtlich gehalten, unbelegt)",
+      "quellen/zeitlicher_ablauf_verhandlungen.md"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "ja",
+       "text": "BI: Infoveranstaltungen glichen „Werbeveranstaltungen des Projektierers“ (Positionspapier S. 2)."
+      },
+      "eigen": {
+       "wert": "früher anders",
+       "text": "BM 07.09.2026: alles „frühzeitig … mit den Parlamentariern diskutiert“; tatsächlich Vorlage erst 13.08.2026."
+      },
+      "wirklichkeit": {
+       "wert": "teilweise",
+       "relevanz": "relevant",
+       "text": "Zwei Abende ja, aber nach dem Beschluss."
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": "„Gleich zu Beginn“ blendet die Monate davor aus."
+      },
+      "weggelassen": [
+       "Verhandlungen seit April/Mai 2026",
+       "Platzbegrenzung 60 Personen",
+       "Unterstützer-PM 04.09.2026 vor dem ersten Dialog"
+      ]
+     }
+    }
+   ],
+   "id": "P020",
+   "nr": 20,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/kraftwerk-schluechtern"
+  },
+  {
+   "seite": "Kraftwerk Schlüchtern",
+   "bereich": "Verfahren & Transparenz",
+   "standort": "Schlüchtern",
+   "typ": "Zusage",
+   "fiktion": null,
+   "aussage": "„Wir legen der Stadt alle Gutachten und Planungen einschließlich der Machbarkeitsstudie vor dem Satzungsbeschluss offen.“",
+   "fundstelle": "Kraftwerk Schlüchtern",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "Eine Zusage, deren Einhaltung offen ist. „Der Stadt offenlegen“ ist nicht dasselbe wie „öffentlich machen“. Bisherige Zusagen zu Terminen (Betreiber bis Mitte Oktober, Gutachten bis Q4 2026) wurden nicht eingehalten.",
+     "begruendung": [
+      "Betreiber sollte bis Mitte Oktober 2026 genannt werden (Anzeige 19.09.2026). Stand 30.12.2026: nicht genannt.",
+      "Die Planrechnung „liegt der Stadt vor“, ist aber nicht öffentlich.",
+      "Die Stavo hat am 07.09.2026 eine 14-Tage-Klausel für alle Prüfungs- und Verhandlungsergebnisse beschlossen. Ergebnisse sind bisher nicht öffentlich."
+     ],
+     "belege": [
+      "Anzeige der Stadt im BWWB 19.09.2026 „Der Anfang ist gemacht“ (Fragen und Antworten, quellen/stadt_anzeige_2026_09_19/)",
+      "Amtsblatt 40/2026, S. 20–23 (Stavo 07.09.2026, Beschlusspunkte 1–10)"
+     ],
+     "fragen": [
+      "Werden die Gutachten auch der Öffentlichkeit zugänglich gemacht, und wann?"
+     ],
+     "raster": {
+      "bi": {
+       "wert": "nicht zutreffend",
+       "text": ""
+      },
+      "eigen": {
+       "wert": "früher anders",
+       "text": "Möller 27.08.2026: Gutachten bis zur Kaufentscheidung Q4 2026."
+      },
+      "wirklichkeit": {
+       "wert": "offen",
+       "relevanz": "relevant",
+       "text": "Zusage, Einhaltung offen."
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": "„Der Stadt“ offenlegen ist nicht „öffentlich“."
+      },
+      "weggelassen": [
+       "Nicht eingehaltene Termine (Betreiber Mitte Oktober)"
+      ]
+     }
+    }
+   ],
+   "id": "P021",
+   "nr": 21,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/kraftwerk-schluechtern"
+  },
+  {
+   "seite": "Kraftwerk Schlüchtern",
+   "bereich": "Verfahren & Transparenz",
+   "standort": "Schlüchtern",
+   "typ": "Behauptung",
+   "fiktion": null,
+   "aussage": "„Die Sicherung des Grundstücks ist nur der erste Schritt.“",
+   "fundstelle": "Kraftwerk Schlüchtern",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "irreführend",
+     "kurz": "Das Grundstück ist nicht gesichert. Die Beschlussvorlage zum Verkauf wurde am 14.12.2026 zurückgezogen; die Stavo soll erst am 25.01.2027 entscheiden.",
+     "begruendung": [
+      "Amtsblatt 50/2026, S. 13: BM Möller zog die Vorlage zurück; Bürgerinformation 18.01.2027 im KuBe, Beschluss am 25.01.2027 geplant.",
+      "Selbst der Beschlussentwurf sieht nur ein „exklusives, nicht dinglich gesichertes Recht“ vor, unter der Bedingung einer Machbarkeitsstudie bis 30.06.2027."
+     ],
+     "belege": [
+      "Amtsblatt 50/2026, S. 2–5 (HFA 03.12.2026, geänderter Beschlusstext Grundstücksverkauf) und S. 13 (Stavo 14.12.2026: Vorlage zurückgezogen, neu am 25.01.2027)"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "nicht zutreffend",
+       "text": ""
+      },
+      "eigen": {
+       "wert": "keine",
+       "text": ""
+      },
+      "wirklichkeit": {
+       "wert": "stimmt nicht",
+       "relevanz": "relevant",
+       "text": "Grundstück ist nicht gesichert."
+      },
+      "argumentation": {
+       "wert": "Scheinargument",
+       "text": "Ein offener Beschluss wird als erledigt dargestellt."
+      },
+      "weggelassen": [
+       "Vorlage am 14.12.2026 zurückgezogen",
+       "Entscheidung 25.01.2027"
+      ]
+     }
+    }
+   ],
+   "id": "P022",
+   "nr": 22,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/kraftwerk-schluechtern"
+  },
+  {
+   "seite": "Kraftwerk Schlüchtern",
+   "bereich": "Geld & Gewerbesteuer",
+   "standort": "Schlüchtern",
+   "typ": "Zusage",
+   "fiktion": null,
+   "aussage": "„Ansiedlungsgarantie: Vorgesehen ist, dass die Betreibergesellschaft ihren steuerlichen Sitz in Schlüchtern nimmt.“",
+   "fundstelle": "Kraftwerk Schlüchtern",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "„Vorgesehen“ ist keine Garantie, und den Betreiber gibt es nicht. Gewerbesteuer fällt ohnehin an der Betriebsstätte an; wichtiger ist, ob der Gewinn in Schlüchtern anfällt oder über Leasing und Konzernstrukturen woanders.",
+     "begruendung": [
+      "Der Begriff „Garantie“ steht neben „vorgesehen“: Das ist eine Absicht.",
+      "Laut Anzeige 19.09.2026 soll die Gewerbesteuer vor allem über Leasingraten entstehen. Wer die Leasinggesellschaft ist und wo sie sitzt, ist offen.",
+      "Hat ein Betreiber mehrere Betriebsstätten, wird die Gewerbesteuer zerlegt."
+     ],
+     "belege": [
+      "Anzeige der Stadt im BWWB 19.09.2026 „Der Anfang ist gemacht“ (Fragen und Antworten, quellen/stadt_anzeige_2026_09_19/)"
+     ],
+     "fragen": [
+      "Wer ist Leasinggeber, wer Betreiber, wo werden die Gewinne versteuert?"
+     ],
+     "raster": {
+      "bi": {
+       "wert": "nicht zutreffend",
+       "text": ""
+      },
+      "eigen": {
+       "wert": "keine",
+       "text": ""
+      },
+      "wirklichkeit": {
+       "wert": "offen",
+       "relevanz": "relevant",
+       "text": "Absicht, keine Garantie."
+      },
+      "argumentation": {
+       "wert": "Scheinargument",
+       "text": "Wort „Garantie“ für eine Absicht."
+      },
+      "weggelassen": [
+       "Leasingmodell, Gewinnverlagerung, Zerlegung"
+      ]
+     }
+    }
+   ],
+   "id": "P023",
+   "nr": 23,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/kraftwerk-schluechtern"
+  },
+  {
+   "seite": "Kraftwerk Schlüchtern",
+   "bereich": "Geld & Gewerbesteuer",
+   "standort": "Schlüchtern",
+   "typ": "Zahl",
+   "fiktion": null,
+   "aussage": "„Gewerbesteuer: nach derzeitiger Planung im Durchschnitt rund 3,5 Mio. € pro Jahr.“",
+   "fundstelle": "Kraftwerk Schlüchtern",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "Der Projektierer selbst rechnet: 3,76 Mio. brutto, rund 3,4 Mio. nach Umlage, rund 1,6 Mio. pro Jahr für den Gemeindehaushalt nach Kreis- und Schulumlage. Ohne Betreiber und Vertrag ist das eine indikative Rechnung.",
+     "begruendung": [
+      "Schaubild 3: Gewerbeertrag Ø 28,2 Mio. €, Messbetrag 0,99 Mio., brutto 3,76 Mio., netto rd. 3,4 Mio., Gemeindehaushalt rd. 1,6 Mio. €/Jahr; Hinweis „indikative, vereinfachte Berechnung“.",
+      "Die von der Stavo am 07.09.2026 (Punkt 10) beauftragte „belastbare wirtschaftliche und steuerliche Bewertung“ ist nicht veröffentlicht.",
+      "Was bei der Stadt bleibt, sind laut dieser Rechnung nicht 3,5, sondern rund 1,6 Mio. € im Jahr."
+     ],
+     "belege": [
+      "Schaubilder des Projektierers, „Frag doch mal die Stadt“, KuBe 27.09.2026 (Fotos der BI, quellen/roitman_schaubilder_2026_09_27/), Schaubild 3",
+      "Amtsblatt 40/2026, S. 20–23 (Stavo 07.09.2026, Beschlusspunkte 1–10)",
+      "Positionspapier der BI, Stand 11.11.2026, S. 6"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "ja",
+       "text": "BI: 3,5 Mio. unbelegt, nach Umlagen 1,6 Mio. (Positionspapier S. 3 und 6)."
+      },
+      "eigen": {
+       "wert": "deckt sich",
+       "text": "Stadt 19.09.2026: ca. 3,5 Mio. €/Jahr; Schaubild 3: Gemeindehaushalt 1,6 Mio."
+      },
+      "wirklichkeit": {
+       "wert": "teilweise",
+       "relevanz": "relevant",
+       "text": "Indikative Rechnung des Projektierers."
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": "Bruttozahl statt Haushaltszahl."
+      },
+      "weggelassen": [
+       "1,6 Mio. nach Umlagen",
+       "Nur 15 statt 30 Jahre",
+       "Kein Betreiber"
+      ]
+     }
+    }
+   ],
+   "id": "P024",
+   "nr": 24,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/kraftwerk-schluechtern"
+  },
+  {
+   "seite": "Kraftwerk Schlüchtern",
+   "bereich": "Strom & Netz",
+   "standort": "Schlüchtern",
+   "typ": "Behauptung",
+   "fiktion": null,
+   "aussage": "„Strom für das Industriegebiet: Das Kraftwerk kann Strom für Betriebe vor Ort bereitstellen.“",
+   "fundstelle": "Kraftwerk Schlüchtern",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "Möglich, aber offen zu welchen Bedingungen. Wenn das Kraftwerk nur etwa 35 % des Jahres läuft, kann es keine dauerhafte Versorgung zusagen. Zudem: „Industriegebiet“ ist bisher ein Gewerbegebiet.",
+     "begruendung": [
+      "Schaubild 1: „10 MW für Gewerbe“ als „zusätzliche Stromoption“.",
+      "Der Standort ist ein Gewerbegebiet; das Vorhaben braucht eine Bebauungsplanänderung (Sondergebiet). Die Seite nennt es bereits „Industriegebiet“."
+     ],
+     "belege": [
+      "Schaubilder des Projektierers, „Frag doch mal die Stadt“, KuBe 27.09.2026 (Fotos der BI, quellen/roitman_schaubilder_2026_09_27/), Schaubild 1"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "nicht zutreffend",
+       "text": ""
+      },
+      "eigen": {
+       "wert": "deckt sich",
+       "text": "Schaubild 1: 10 MW für Gewerbe."
+      },
+      "wirklichkeit": {
+       "wert": "offen",
+       "relevanz": "wenig relevant",
+       "text": "Bedingungen unklar."
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": "Spricht schon von „Industriegebiet“."
+      },
+      "weggelassen": [
+       "Gewerbe- wird Sondergebiet",
+       "Keine Dauerversorgung bei 35 % Laufzeit"
+      ]
+     }
+    }
+   ],
+   "id": "P025",
+   "nr": 25,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/kraftwerk-schluechtern"
+  },
+  {
+   "seite": "Kraftwerk Schlüchtern",
+   "bereich": "Strom & Netz",
+   "standort": "Schlüchtern",
+   "typ": "Zahl",
+   "fiktion": null,
+   "aussage": "„Niedrigere Netzkosten: Nach unserer Planung entfallen Redispatch-Kosten für 105 MW über rund 5.000 Stunden im Jahr.“",
+   "fundstelle": "Kraftwerk Schlüchtern",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "widersprüchlich",
+     "kurz": "Passt rechnerisch nicht zu den eigenen 5 % abgeregeltem Windstrom: 105 MW × 5.000 h = 525 GWh, das wären rund ein Drittel des Jahresbedarfs des Rechenzentrums.",
+     "begruendung": [
+      "Rechenzentrum: 160 MW IT-Leistung, 200 MVA. Jahresbedarf grob 1,4 bis 1,75 TWh.",
+      "5 % davon (der genannte Anteil „Windstrom, der sonst abgeregelt würde“) sind 70 bis 90 GWh, nicht 525 GWh.",
+      "Ob und in welchem Umfang Redispatch-Kosten tatsächlich entfallen, entscheidet der Netzbetreiber. Ein Beleg fehlt.",
+      "Achtung: Rechnung der KI, Annahmen zum Jahresbedarf bitte prüfen."
+     ],
+     "belege": [
+      "frankcube.de, Abzug 30.12.2026, Rechenzentrum_Birstein (Leistung)"
+     ],
+     "fragen": [
+      "Woher stammen 105 MW und 5.000 Stunden?"
+     ],
+     "raster": {
+      "bi": {
+       "wert": "nicht zutreffend",
+       "text": ""
+      },
+      "eigen": {
+       "wert": "keine",
+       "text": ""
+      },
+      "wirklichkeit": {
+       "wert": "offen",
+       "relevanz": "wenig relevant",
+       "text": "Rechnung passt nicht zu den eigenen 5 %."
+      },
+      "argumentation": {
+       "wert": "Scheinargument",
+       "text": "Technischer Begriff ohne Beleg soll Nutzen für alle Stromkunden zeigen."
+      },
+      "weggelassen": [
+       "Herleitung 105 MW × 5.000 h"
+      ]
+     }
+    }
+   ],
+   "id": "P026",
+   "nr": 26,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/kraftwerk-schluechtern"
+  },
+  {
+   "seite": "Kraftwerk Schlüchtern",
+   "bereich": "Wärme",
+   "standort": "Schlüchtern",
+   "typ": "Behauptung",
+   "fiktion": null,
+   "aussage": "„Wärme und Kühlung: Die Wärme aus dem Kraftwerk kann für Fernwärme und Kühlung in Schlüchtern genutzt werden. Die Planung dafür liegt beim örtlichen Versorger.“",
+   "fundstelle": "Kraftwerk Schlüchtern",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "Die Verantwortung wird an den Versorger weitergereicht. Ein Netz gibt es nicht, und eine Wärmequelle für nur 15 Jahre trägt den Aufbau eines Netzes kaum. Die Angaben zur Wärmemenge widersprechen sich.",
+     "begruendung": [
+      "Wärmeangaben: 200 MW (Schaubild 4), 26 MWth Fernwärme-Potential RhönEnergie (Schaubild 2), „etwa 50 MW für bis zu 10.000 Haushalte“ (BM Möller), 100 MW im Winter (Rede 07.09.2026).",
+      "Rede BM: „heute gibt es hier noch kein Fernwärmenetz“.",
+      "Fernwärmenetze brauchen erfahrungsgemäß 5 bis 10 Jahre von Planung bis Betrieb. Bei 15 Jahren Kraftwerkslaufzeit bliebe wenig Nutzungszeit (Einschätzung der BI)."
+     ],
+     "belege": [
+      "Schaubilder des Projektierers, „Frag doch mal die Stadt“, KuBe 27.09.2026 (Fotos der BI, quellen/roitman_schaubilder_2026_09_27/), Schaubilder 2 und 4",
+      "Redemanuskript BM Möller, Stavo 07.09.2026 (ob wörtlich gehalten, unbelegt)",
+      "quellen/zitat_moeller_fernwaerme.md",
+      "quellen/fernwaerme_vs_glasfaser_bauaufwand.md"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "ja",
+       "text": "BI: Abwärme für Schlüchtern viel zu groß, Fernwärmenetz kaum realisierbar (Positionspapier S. 6–7)."
+      },
+      "eigen": {
+       "wert": "früher anders",
+       "text": "BM: 50 MW für 10.000 Haushalte bzw. 100 MW im Winter; Schaubild 2: 26 MWth; Schaubild 4: 200 MW."
+      },
+      "wirklichkeit": {
+       "wert": "offen",
+       "relevanz": "relevant",
+       "text": "Nutzung möglich, aber kein Netz, keine Planung, Laufzeit 15 Jahre."
+      },
+      "argumentation": {
+       "wert": "Scheinargument",
+       "text": "Versprechen wird an den Versorger weitergereicht."
+      },
+      "weggelassen": [
+       "Kosten des Netzes für Stadt und Bürger",
+       "Laufzeit 15 Jahre vs. Bauzeit Netz"
+      ]
+     }
+    }
+   ],
+   "id": "P027",
+   "nr": 27,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/kraftwerk-schluechtern"
+  },
+  {
+   "seite": "Kraftwerk Schlüchtern",
+   "bereich": "Bau & Maße",
+   "standort": "Schlüchtern",
+   "typ": "Behauptung",
+   "fiktion": null,
+   "aussage": "Bildunterschrift: „rund 20 Meter hohes Gebäude, rund 60 Meter hohe Schornsteine“ (Bild „Fiktion / Wirklichkeit“).",
+   "fundstelle": "Kraftwerk Schlüchtern",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "Die Maße decken sich mit früheren Angaben (Gebäude 160 × 90 × 20 m, Schornsteine bis 60 m). Das Bild selbst zeigt Windräder im Hintergrund, die vom Standort aus nicht zu sehen sind, und eine wechselnde Zahl von Schornsteinen.",
+     "begruendung": [
+      "GNZ 26.08.2026: 160 m lang, 90 m breit, 20 m hoch, Schornsteine bis 60 m.",
+      "BM Möller 07.09.2026: Schornsteine „maximal 50 % höher als bisherige Funktürme“.",
+      "Prüfung der BI vom 30.12.2026: Das nächste Windrad (E-115, Breitenbach, 207 m) steht rund 3,7 km entfernt; das Bild nennt 270 m. Schornsteinzahl: Rendering 3, Schaubild 4 einer, dieses Bild 2.",
+      "Die Grundfläche von 14.400 m² entspricht 54 % der vier Flurstücke (26.553 m²)."
+     ],
+     "belege": [
+      "GNZ 26.08.2026 „750 Mio. Kraftwerk“",
+      "Redemanuskript BM Möller, Stavo 07.09.2026 (ob wörtlich gehalten, unbelegt)",
+      "Prüfung „Fiktion vs. Wirklichkeit“ der BI, 30.12.2026 (socialmedia-posts/pruefung_fiktion_wirklichkeit/)"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "ja",
+       "text": "BI: 60 m hohe Schornsteine verunstalten das Stadtbild (Positionspapier S. 1)."
+      },
+      "eigen": {
+       "wert": "deckt sich",
+       "text": "GNZ 26.08.2026: 160 × 90 × 20 m, bis 60 m."
+      },
+      "wirklichkeit": {
+       "wert": "teilweise",
+       "relevanz": "relevant",
+       "text": "Maße stimmen, Bildkomposition nicht (Windräder, Schornsteinzahl)."
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": "Bild verkleinert die Wirkung durch Windräder im Hintergrund."
+      },
+      "weggelassen": [
+       "Gebäudelänge 160 m",
+       "Sichtbarkeit von der Stadt"
+      ]
+     }
+    }
+   ],
+   "id": "P028",
+   "nr": 28,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/kraftwerk-schluechtern"
+  },
+  {
+   "seite": "Faktencheck",
+   "bereich": "Wasser",
+   "standort": "Schlüchtern",
+   "typ": "Fiktion/Fakt",
+   "fiktion": "„Das Kraftwerk verbraucht viel Wasser und kühlt mit Verdunstung.“",
+   "aussage": "„Es ist keine Verdunstungskühlung geplant.“",
+   "fundstelle": "Faktencheck",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "widersprüchlich",
+     "kurz": "Das eigene Schaubild 8 vom 27.09.2026 sieht an Spitzentagen eine „adiabatische Unterstützung“ vor, also Verdunstungskühlung, mit bis zu 430 m³ Wasser pro Tag.",
+     "begruendung": [
+      "Schaubild 8: „Optionale Feuchtezuschaltung (adiabatische Unterstützung)“, „Leichte, lokale Erhöhung der Luftfeuchte“.",
+      "Richtig ist: Keine dauerhafte Nasskühlung und keine Kühltürme."
+     ],
+     "belege": [
+      "Schaubilder des Projektierers, „Frag doch mal die Stadt“, KuBe 27.09.2026 (Fotos der BI, quellen/roitman_schaubilder_2026_09_27/), Schaubild 8"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "teilweise",
+       "text": "BI: „immenser Wasserverbrauch“, Verdunstungskühlung „typischerweise“ (Positionspapier S. 4). Als Annahme formuliert."
+      },
+      "eigen": {
+       "wert": "stützt die Kritik",
+       "text": "Schaubild 8 sieht selbst adiabatische Kühlung an Spitzentagen vor."
+      },
+      "wirklichkeit": {
+       "wert": "teilweise",
+       "relevanz": "relevant",
+       "text": "Keine Dauer-Verdunstung, aber an Spitzentagen ja."
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": "Eigene Feuchtezuschaltung wird verschwiegen."
+      },
+      "weggelassen": [
+       "430 m³/Tag an Spitzentagen"
+      ]
+     }
+    }
+   ],
+   "id": "P029",
+   "nr": 29,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/faktencheck"
+  },
+  {
+   "seite": "Faktencheck",
+   "bereich": "Wasser",
+   "standort": "Schlüchtern",
+   "typ": "Zahl",
+   "fiktion": null,
+   "aussage": "„Für die gesamte Anlage gehen wir derzeit von höchstens 3.000 m³ pro Jahr aus. Das entspricht etwa dem Jahresverbrauch von 65 Einwohnern.“",
+   "fundstelle": "Faktencheck",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "Die Umrechnung stimmt (3.000 m³ ÷ 65 ≈ 46 m³ pro Kopf und Jahr, rund 126 l am Tag). Die Ausgangszahl ist ein Planwert ohne Herleitung (siehe Punkt „höchstens 3.000 m³“).",
+     "begruendung": [
+      "Rechnung geprüft: 125 l × 365 = 45,6 m³ pro Person; 3.000 ÷ 45,6 = 66 Personen."
+     ],
+     "belege": [
+      "Schaubilder des Projektierers, „Frag doch mal die Stadt“, KuBe 27.09.2026 (Fotos der BI, quellen/roitman_schaubilder_2026_09_27/), Schaubild 8"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "nicht zutreffend",
+       "text": ""
+      },
+      "eigen": {
+       "wert": "früher anders",
+       "text": "Siehe Punkt 8."
+      },
+      "wirklichkeit": {
+       "wert": "teilweise",
+       "relevanz": "relevant",
+       "text": "Umrechnung korrekt, Ausgangswert ungeprüft."
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": "Vergleich mit 65 Einwohnern lässt die Zahl klein wirken."
+      },
+      "weggelassen": [
+       "Tagesspitzen"
+      ]
+     }
+    }
+   ],
+   "id": "P030",
+   "nr": 30,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/faktencheck"
+  },
+  {
+   "seite": "Faktencheck",
+   "bereich": "Wasser",
+   "standort": "Schlüchtern",
+   "typ": "Behauptung",
+   "fiktion": null,
+   "aussage": "„An heißen Sommertagen läuft das Kraftwerk nach heutiger Planung meist nicht, weil dann genug erneuerbarer Strom verfügbar ist.“",
+   "fundstelle": "Faktencheck",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "unbelegt",
+     "kurz": "Kein Beleg. Gerade an heißen Tagen braucht ein Rechenzentrum viel Kühlstrom, und nachts liefert Solar nichts. Die eigene Wasserbilanz rechnet ausdrücklich mit Spitzentagen.",
+     "begruendung": [
+      "Schaubild 8 kalkuliert die Wasserbilanz „an Spitzentagen“, also für heiße Tage im Betrieb.",
+      "Laut Anzeige 19.09.2026 werden die Brennstoffzellen-Wasserreserven ab etwa 36 °C zur Kühlung der Gasmotoren genutzt. Das setzt Betrieb an heißen Tagen voraus."
+     ],
+     "belege": [
+      "Schaubilder des Projektierers, „Frag doch mal die Stadt“, KuBe 27.09.2026 (Fotos der BI, quellen/roitman_schaubilder_2026_09_27/), Schaubild 8",
+      "Anzeige der Stadt im BWWB 19.09.2026 „Der Anfang ist gemacht“ (Fragen und Antworten, quellen/stadt_anzeige_2026_09_19/)"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "nicht zutreffend",
+       "text": ""
+      },
+      "eigen": {
+       "wert": "stützt die Kritik",
+       "text": "19.09.2026: Kühlung der Gasmotoren mit Wasser ab ca. 36 °C, also Betrieb an heißen Tagen."
+      },
+      "wirklichkeit": {
+       "wert": "offen",
+       "relevanz": "relevant",
+       "text": "Keine Betriebsprofile veröffentlicht."
+      },
+      "argumentation": {
+       "wert": "Scheinargument",
+       "text": "Behauptung ohne Betriebsdaten entschärft das Wasserthema."
+      },
+      "weggelassen": [
+       "Kühlbedarf des Rechenzentrums im Sommer",
+       "Nachtbetrieb ohne Solar"
+      ]
+     }
+    }
+   ],
+   "id": "P031",
+   "nr": 31,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/faktencheck"
+  },
+  {
+   "seite": "Faktencheck",
+   "bereich": "Wasser",
+   "standort": "Schlüchtern",
+   "typ": "Fiktion/Fakt",
+   "fiktion": "„Kühltürme erzeugen im Winter Industrieschnee.“",
+   "aussage": "„Es sind keine Kühltürme geplant.“",
+   "fundstelle": "Faktencheck",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "korrekt",
+     "kurz": "Stimmt mit den Plänen überein (Trockenkühlung). Die im Positionspapier der BI genannten Kühltürme und der „Industrieschnee“ beruhen auf einer Annahme, die durch die Unterlagen nicht gedeckt ist.",
+     "begruendung": [
+      "Schaubild 8: Trockenkühlung, kein Kühlturm.",
+      "Empfehlung: Den Punkt Kühltürme/Industrieschnee im Positionspapier korrigieren."
+     ],
+     "belege": [
+      "Schaubilder des Projektierers, „Frag doch mal die Stadt“, KuBe 27.09.2026 (Fotos der BI, quellen/roitman_schaubilder_2026_09_27/), Schaubild 8",
+      "Positionspapier der BI, Stand 11.11.2026, S. 6"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "ja",
+       "text": "BI: Kühltürme und Industrieschnee (Positionspapier S. 6)."
+      },
+      "eigen": {
+       "wert": "keine",
+       "text": "Projektierer hat nie Kühltürme dargestellt."
+      },
+      "wirklichkeit": {
+       "wert": "stimmt",
+       "relevanz": "relevant",
+       "text": "Kein Kühlturm geplant. Hier lag die BI falsch."
+      },
+      "argumentation": {
+       "wert": "sauber",
+       "text": ""
+      },
+      "weggelassen": []
+     }
+    }
+   ],
+   "id": "P032",
+   "nr": 32,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/faktencheck"
+  },
+  {
+   "seite": "Faktencheck",
+   "bereich": "Luft & Gesundheit",
+   "standort": "Schlüchtern",
+   "typ": "Fiktion/Fakt",
+   "fiktion": "„Das Kraftwerk bläst Feinstaub und Ruß ins Tal.“",
+   "aussage": "„Erdgas verbrennt praktisch ohne Feinstaub und ohne Ruß.“",
+   "fundstelle": "Faktencheck",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "Im Vergleich zu Kohle oder Diesel richtig. Gasmotoren stoßen aber Stickoxide, Kohlenmonoxid, Formaldehyd und unverbranntes Methan aus; NOx trägt über Sekundärbildung zum Feinstaub bei.",
+     "begruendung": [
+      "44. BImSchV regelt für Gasmotoren eigene Grenzwerte für NOx, CO und Formaldehyd. Das zeigt, dass diese Stoffe relevant sind.",
+      "Die Ausbreitung im Tal (Inversionslagen) soll laut Seite erst berechnet werden."
+     ],
+     "belege": [
+      "44. BImSchV",
+      "frankcube.de, Abzug 30.12.2026"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "teilweise",
+       "text": "BI: „Bei der Erdgasverbrennung entstehen Feinstaub und Stickoxide“ (Positionspapier S. 4). Ruß nennt die BI nicht."
+      },
+      "eigen": {
+       "wert": "keine",
+       "text": ""
+      },
+      "wirklichkeit": {
+       "wert": "teilweise",
+       "relevanz": "relevant",
+       "text": "Wenig Primärstaub, aber NOx, CO, Formaldehyd."
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": "Widerlegt wird vor allem „Ruß“, das die BI nicht behauptet hat."
+      },
+      "weggelassen": [
+       "Stickoxide als Hauptschadstoff",
+       "Sekundärer Feinstaub"
+      ]
+     }
+    }
+   ],
+   "id": "P033",
+   "nr": 33,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/faktencheck"
+  },
+  {
+   "seite": "Faktencheck",
+   "bereich": "Luft & Gesundheit",
+   "standort": "Schlüchtern",
+   "typ": "Fiktion/Fakt",
+   "fiktion": "„Mit dem Kraftwerk ist Schlüchtern kein Luftkurort mehr.“",
+   "aussage": "„Wir halten die Luftkurort-Werte ein. CO₂ gehört nicht dazu.“",
+   "fundstelle": "Faktencheck",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "Dass CO₂ kein Luftkurort-Messwert ist, stimmt. Die Zusage ist ohne Luftgutachten nicht prüfbar. Und die Kritik der BI bezieht sich auch auf Stadtbild, Erholung und Image, nicht nur auf Messwerte.",
+     "begruendung": [
+      "Siehe Punkt zur Luftkurort-Zusage (Kraftwerk Schlüchtern).",
+      "Die BI vermischt CO₂ und Luftqualität nach eigenem Positionspapier nicht: CO₂ wird dort als Klimathema behandelt, Luftqualität separat (Stickoxide, Feinstaub, Tallage)."
+     ],
+     "belege": [
+      "Hessische Verordnung über die Anerkennung von Kurorten (RP Kassel), § 3: https://rp-kassel.hessen.de/sites/rp-kassel.hessen.de/files/2022-06/rechtsverordnung_0_1.pdf",
+      "Positionspapier der BI, Stand 11.11.2026, S. 4"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "teilweise",
+       "text": "BI: Kraftwerk widerspricht dem Leitbild Luftkurort; nicht wörtlich „kein Luftkurort mehr“."
+      },
+      "eigen": {
+       "wert": "deckt sich",
+       "text": "Stadt 19.09.2026: Zertifikat nicht gefährdet."
+      },
+      "wirklichkeit": {
+       "wert": "teilweise",
+       "relevanz": "relevant",
+       "text": "CO₂ ist kein Luftkurort-Wert, richtig."
+      },
+      "argumentation": {
+       "wert": "Scheinargument",
+       "text": "Unterstellt der Kritik, CO₂ und Luftqualität zu vermischen. Die BI trennt beides."
+      },
+      "weggelassen": [
+       "Stadtbild, Tourismus, Image"
+      ]
+     }
+    }
+   ],
+   "id": "P034",
+   "nr": 34,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/faktencheck"
+  },
+  {
+   "seite": "Faktencheck",
+   "bereich": "Standort & Stadtbild",
+   "standort": "Schlüchtern",
+   "typ": "Behauptung",
+   "fiktion": null,
+   "aussage": "„Der Standort liegt in einem bestehenden Gewerbegebiet.“",
+   "fundstelle": "Faktencheck",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "Stimmt heute. Für das Kraftwerk soll der Bebauungsplan aber zu einem Sondergebiet geändert werden. Aus dem Gewerbegebiet würde ein Industriestandort.",
+     "begruendung": [
+      "Amtsblatt 50/2026: Änderung des Flächennutzungsplans in den Bauausschuss verwiesen; Bebauungsplan bis 30.06.2028 als Bedingung.",
+      "Schaubild 5 des Projektierers nennt das Umfeld selbst „industriell geprägt“."
+     ],
+     "belege": [
+      "Amtsblatt 50/2026, S. 2–5 (HFA 03.12.2026, geänderter Beschlusstext Grundstücksverkauf) und S. 13 (Stavo 14.12.2026: Vorlage zurückgezogen, neu am 25.01.2027)",
+      "Schaubilder des Projektierers, „Frag doch mal die Stadt“, KuBe 27.09.2026 (Fotos der BI, quellen/roitman_schaubilder_2026_09_27/), Schaubild 5"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "nicht zutreffend",
+       "text": ""
+      },
+      "eigen": {
+       "wert": "deckt sich",
+       "text": "Schaubild 5: Umfeld „industriell geprägt“."
+      },
+      "wirklichkeit": {
+       "wert": "teilweise",
+       "relevanz": "relevant",
+       "text": "Heute Gewerbegebiet, künftig Sondergebiet."
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": "Lässt die nötige Umwidmung weg."
+      },
+      "weggelassen": [
+       "Bebauungsplanänderung zum Sondergebiet"
+      ]
+     }
+    }
+   ],
+   "id": "P035",
+   "nr": 35,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/faktencheck"
+  },
+  {
+   "seite": "Faktencheck",
+   "bereich": "Lärm",
+   "standort": "Schlüchtern",
+   "typ": "Fiktion/Fakt",
+   "fiktion": "„Die Anwohner müssen mit Dauerlärm leben.“",
+   "aussage": "„Das Kraftwerk läuft nicht dauernd. Und für Lärm gelten feste Grenzen.“",
+   "fundstelle": "Faktencheck",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "Grenzwerte nach TA Lärm gelten, richtig. „Läuft nicht dauernd“ widerspricht den früheren Angaben zum Dauerbetrieb der Brennstoffzellen. Dachlüfter der Trockenkühlung laufen, solange Wärme abgeführt wird.",
+     "begruendung": [
+      "Siehe Punkt „läuft nur etwa 35 % des Jahres“.",
+      "Anzeige 19.09.2026: Lärm aus ca. 100 m Entfernung nicht mehr herauszuhören (Schätzung der Planer, ohne Gutachten).",
+      "Die nächsten Wohnstraßen liegen rund 650 m entfernt, Elm rund 1 km (Messung der BI im Luftbild)."
+     ],
+     "belege": [
+      "Anzeige der Stadt im BWWB 19.09.2026 „Der Anfang ist gemacht“ (Fragen und Antworten, quellen/stadt_anzeige_2026_09_19/)",
+      "Messung der BI, DOP20 Hessen"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "ja",
+       "text": "BI: „dauerhafte Lärmbelästigung durch Lüftungsanlagen“ (Positionspapier S. 1)."
+      },
+      "eigen": {
+       "wert": "stützt die Kritik",
+       "text": "19.09.2026: Dauerbetrieb der Brennstoffzellen, Trockenkühler mit Ventilatoren."
+      },
+      "wirklichkeit": {
+       "wert": "teilweise",
+       "relevanz": "relevant",
+       "text": "Grenzwerte gelten; Dauerbetrieb wahrscheinlich."
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": "Grenzwerte ersetzen keine Aussage zur Hörbarkeit."
+      },
+      "weggelassen": [
+       "Dachlüfter",
+       "Nachtbetrieb"
+      ]
+     }
+    }
+   ],
+   "id": "P036",
+   "nr": 36,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/faktencheck"
+  },
+  {
+   "seite": "Faktencheck",
+   "bereich": "Sicherheit",
+   "standort": "Schlüchtern",
+   "typ": "Fiktion/Fakt",
+   "fiktion": "„In Schlüchtern entsteht ein großchemischer Betrieb.“",
+   "aussage": "„Ein Kraftwerk ist kein Chemiebetrieb.“",
+   "fundstelle": "Faktencheck",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "Begrifflich richtig. Die BI hatte von „Merkmalen eines großchemischen Betriebs“ gesprochen, wegen angenommener Ammoniak-Lagerung. Wenn nur Harnstofflösung geplant ist, entfällt dieses Argument weitgehend.",
+     "begruendung": [
+      "Positionspapier S. 5: „große Mengen hochgiftigen Ammoniaks“, „Merkmale eines großchemischen Betriebs“.",
+      "Der Projektierer plant laut Seite Harnstofflösung (AdBlue), kein Ammoniak. Verbindlich wird das im Genehmigungsantrag."
+     ],
+     "belege": [
+      "Positionspapier der BI, Stand 11.11.2026, S. 5"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "ja",
+       "text": "BI: „Merkmale eines großchemischen Betriebs“ (Positionspapier S. 5)."
+      },
+      "eigen": {
+       "wert": "keine",
+       "text": ""
+      },
+      "wirklichkeit": {
+       "wert": "stimmt",
+       "relevanz": "relevant",
+       "text": "Kein Chemiebetrieb, wenn Harnstoff statt Ammoniak."
+      },
+      "argumentation": {
+       "wert": "sauber",
+       "text": "Hier ist die BI-Formulierung angreifbar."
+      },
+      "weggelassen": []
+     }
+    }
+   ],
+   "id": "P037",
+   "nr": 37,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/faktencheck"
+  },
+  {
+   "seite": "Faktencheck",
+   "bereich": "Sicherheit",
+   "standort": "Schlüchtern",
+   "typ": "Fiktion/Fakt",
+   "fiktion": "„Für die Abgasreinigung steht ein Chemikalientank am Kraftwerk. Das gefährdet die Anwohner.“",
+   "aussage": "„Von einem Tank mit Harnstofflösung geht für Anwohner praktisch keine Gefahr aus.“",
+   "fundstelle": "Faktencheck",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "korrekt",
+     "kurz": "Harnstofflösung 32,5 % (AdBlue) ist nach CLP-Verordnung nicht als gefährlich eingestuft, nicht brennbar. Zutreffend, sofern es bei Harnstoff statt Ammoniak bleibt.",
+     "begruendung": [
+      "Sicherheitsdatenblätter AdBlue: keine Einstufung nach CLP.",
+      "Offen: Menge und Lage des Tanks; Ammoniak entsteht bei Zersetzung (Hitze, Brand)."
+     ],
+     "belege": [
+      "Sicherheitsdatenblatt AdBlue (z. B. Hersteller-SDB)"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "ja",
+       "text": "BI: „große Mengen hochgiftigen Ammoniaks“ (Positionspapier S. 5)."
+      },
+      "eigen": {
+       "wert": "keine",
+       "text": ""
+      },
+      "wirklichkeit": {
+       "wert": "stimmt",
+       "relevanz": "relevant",
+       "text": "AdBlue nicht als gefährlich eingestuft."
+      },
+      "argumentation": {
+       "wert": "sauber",
+       "text": ""
+      },
+      "weggelassen": [
+       "Tankgröße"
+      ]
+     }
+    }
+   ],
+   "id": "P038",
+   "nr": 38,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/faktencheck"
+  },
+  {
+   "seite": "Faktencheck",
+   "bereich": "Sicherheit",
+   "standort": "Schlüchtern",
+   "typ": "Fiktion/Fakt",
+   "fiktion": "„Ein Gaskraftwerk kann einen Super-GAU verursachen.“",
+   "aussage": "„Gaskraftwerke sind eine bewährte Technik, die es seit Jahren gibt und die in Deutschland sicher betrieben wird.“",
+   "fundstelle": "Faktencheck",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "Für klassische Gaskraftwerke weitgehend zutreffend. Geplant ist aber eine in Deutschland unübliche Kombination: Brennstoffzellen im Maßstab von rund 130 bis 200 MW, später Wasserstoff. Für diese Größe fehlt die Betriebserfahrung hierzulande.",
+     "begruendung": [
+      "Die Seite widerlegt eine Behauptung („Super-GAU“), deren Urheber sie nicht nennt. Die BI spricht im Positionspapier von einem Restrisiko, nicht von einem Super-GAU.",
+      "Der Leipzig-Unfall 1994 ist von der KI noch nicht überprüft.",
+      "Wasserstoff hat ein anderes Risikoprofil als Erdgas (Zündenergie, Explosionsbereich). Das gilt ab der Umstellung."
+     ],
+     "belege": [
+      "Positionspapier der BI, Stand 11.11.2026, S. 5"
+     ],
+     "fragen": [
+      "Quelle für den Unfall in Leipzig 1994?"
+     ],
+     "raster": {
+      "bi": {
+       "wert": "nein",
+       "text": "„Super-GAU“ kommt im Positionspapier nicht vor; die BI spricht von einem Restrisiko."
+      },
+      "eigen": {
+       "wert": "deckt sich",
+       "text": "Stadt 19.09.2026: technische Risiken „nicht groß“."
+      },
+      "wirklichkeit": {
+       "wert": "teilweise",
+       "relevanz": "lenkt ab",
+       "text": "Klassische Gaskraftwerke sind sicher; die geplante Kombination ist neu."
+      },
+      "argumentation": {
+       "wert": "Scheinargument",
+       "text": "Eine übertriebene Behauptung wird widerlegt, die so niemand belegbar aufgestellt hat (Strohmann)."
+      },
+      "weggelassen": [
+       "Neue Technik in dieser Größe",
+       "Wasserstoff ab Umstellung"
+      ]
+     }
+    }
+   ],
+   "id": "P039",
+   "nr": 39,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/faktencheck"
+  },
+  {
+   "seite": "Faktencheck",
+   "bereich": "Klima & Energie",
+   "standort": "Schlüchtern",
+   "typ": "Fiktion/Fakt",
+   "fiktion": "„Strom aus dem Netz wäre besser fürs Klima als dieses Kraftwerk.“",
+   "aussage": "„Nach unserer Planung verursacht das Konzept weniger CO₂ als Strom aus dem Netz.“",
+   "fundstelle": "Faktencheck",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "Für das Gesamtsystem Rechenzentrum mag das rechnerisch stimmen, weil 60 % Wind eingerechnet werden. Das Kraftwerk selbst stößt laut Projektierer rund 180.000 bis 188.000 t CO₂ pro Jahr in Schlüchtern aus.",
+     "begruendung": [
+      "Schaubild 9: 720.000 t in 4 Jahren Erdgasbetrieb (≈ 180.000 t/Jahr); ab 2034 setzt das Plakat Wasserstoff mit 0 t an.",
+      "Anzeige 19.09.2026: Planer gehen von ca. 188.000 t CO₂ pro Jahr aus.",
+      "Gasstrom liegt je kWh in ähnlicher Größe wie der heutige Netzmix (Brennstoffzelle rund 0,31–0,38 t/MWh, Gasmotor rund 0,46 t/MWh; Netz 2024 laut UBA rund 0,36 t/MWh). Der Vorteil entsteht durch den eingerechneten Wind, nicht durch das Kraftwerk.",
+      "Wenn die Umstellung auf Wasserstoff ausbleibt, gilt der Erdgaswert für die gesamte Laufzeit."
+     ],
+     "belege": [
+      "Schaubilder des Projektierers, „Frag doch mal die Stadt“, KuBe 27.09.2026 (Fotos der BI, quellen/roitman_schaubilder_2026_09_27/), Schaubild 9",
+      "Anzeige der Stadt im BWWB 19.09.2026 „Der Anfang ist gemacht“ (Fragen und Antworten, quellen/stadt_anzeige_2026_09_19/)",
+      "UBA, CO₂-Emissionsfaktor Strommix (noch abzugleichen)"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "teilweise",
+       "text": "BI: Gesamtbilanz „extrem klimaschädlich“ (Positionspapier S. 4); Netzvergleich so nicht formuliert."
+      },
+      "eigen": {
+       "wert": "früher anders",
+       "text": "Drei verschiedene Einsparzahlen (25.000 / 153.000 / 2.535.000 t)."
+      },
+      "wirklichkeit": {
+       "wert": "teilweise",
+       "relevanz": "relevant",
+       "text": "Kraftwerk allein 180.000–188.000 t/Jahr."
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": "Wind wird dem Kraftwerk gutgeschrieben."
+      },
+      "weggelassen": [
+       "188.000 t CO₂ pro Jahr vor Ort"
+      ]
+     }
+    }
+   ],
+   "id": "P040",
+   "nr": 40,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/faktencheck"
+  },
+  {
+   "seite": "Faktencheck",
+   "bereich": "Klima & Energie",
+   "standort": "Schlüchtern",
+   "typ": "Fiktion/Fakt",
+   "fiktion": "„Für die Umwelt gäbe es bessere Lösungen als dieses Kraftwerk.“",
+   "aussage": "„Nach heutigem Stand ist es die sauberste Lösung, die machbar ist.“",
+   "fundstelle": "Faktencheck",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "irreführend",
+     "kurz": "Werturteil. Alternativen wie großer Batteriespeicher plus Netz, Standort mit Netzanschluss oder kleineres Rechenzentrum werden nicht ernsthaft verglichen.",
+     "begruendung": [
+      "Heise/dpa 21.12.2026: Batteriespeicher Pulverdingen 1 GW / 4 GWh, genehmigt in unter 24 Monaten (Einordnung der BI: 4 GWh ≈ 20 h Bedarf des Rechenzentrums).",
+      "„Machbar“ meint hier: machbar für dieses Rechenzentrum an diesem Standort zu diesen Kosten."
+     ],
+     "belege": [
+      "quellen/heise_2026_12_21_xxl_batteriespeicher_pulverdingen.md"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "teilweise",
+       "text": "BI: kleineres Rechenzentrum mit Netzversorgung wäre richtig (Positionspapier S. 3)."
+      },
+      "eigen": {
+       "wert": "keine",
+       "text": ""
+      },
+      "wirklichkeit": {
+       "wert": "offen",
+       "relevanz": "relevant",
+       "text": "Werturteil."
+      },
+      "argumentation": {
+       "wert": "Scheinargument",
+       "text": "Ziel (dieses Rechenzentrum hier) wird nicht hinterfragt."
+      },
+      "weggelassen": [
+       "Batteriespeicher-Großprojekte",
+       "Kleineres Rechenzentrum"
+      ]
+     }
+    }
+   ],
+   "id": "P041",
+   "nr": 41,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/faktencheck"
+  },
+  {
+   "seite": "Faktencheck",
+   "bereich": "Betrieb & Laufzeit",
+   "standort": "Schlüchtern",
+   "typ": "Fiktion/Fakt",
+   "fiktion": "„Das Kraftwerk läuft rund um die Uhr, 365 Tage im Jahr.“",
+   "aussage": "„Das Kraftwerk läuft nur etwa 35 % des Jahres.“",
+   "fundstelle": "Faktencheck",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "widersprüchlich",
+     "kurz": "Siehe Hauptpunkt zur Laufzeit: Widerspricht den eigenen Wärmezahlen (≈ 66 % des Jahres) und den Angaben vom 19.09.2026 (Brennstoffzellen 80 %, nur Gasmotoren 23 Tage).",
+     "begruendung": [
+      "„Störenden Motorenlärm gibt es auch im Betrieb nicht“ ist eine Behauptung ohne Schallgutachten."
+     ],
+     "belege": [
+      "Schaubilder des Projektierers, „Frag doch mal die Stadt“, KuBe 27.09.2026 (Fotos der BI, quellen/roitman_schaubilder_2026_09_27/), Schaubild 2",
+      "Anzeige der Stadt im BWWB 19.09.2026 „Der Anfang ist gemacht“ (Fragen und Antworten, quellen/stadt_anzeige_2026_09_19/)"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "teilweise",
+       "text": "Nicht wörtlich im Positionspapier; frühere BI-Darstellungen sprachen von Dauerbetrieb (Prüfung 30.12.2026)."
+      },
+      "eigen": {
+       "wert": "stützt die Kritik",
+       "text": "19.09.2026: Brennstoffzellen als Dauerversorgung, Drei-Schicht-Betrieb."
+      },
+      "wirklichkeit": {
+       "wert": "stimmt nicht",
+       "relevanz": "relevant",
+       "text": "Siehe Punkt 7."
+      },
+      "argumentation": {
+       "wert": "Scheinargument",
+       "text": ""
+      },
+      "weggelassen": [
+       "Dauerbetrieb der Brennstoffzellen"
+      ]
+     }
+    }
+   ],
+   "id": "P042",
+   "nr": 42,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/faktencheck"
+  },
+  {
+   "seite": "Faktencheck",
+   "bereich": "Wasserstoff",
+   "standort": "Schlüchtern",
+   "typ": "Fiktion/Fakt",
+   "fiktion": "„In Schlüchtern wird blauer Wasserstoff hergestellt.“",
+   "aussage": "„Blauer Wasserstoff kommt aus dem neuen Wasserstoff-Kernnetz. Vor Ort wird er nicht hergestellt.“",
+   "fundstelle": "Faktencheck",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "Die BI hatte im Positionspapier angenommen, dass mangels Pipeline vor Ort reformiert werden müsste. Die jetzige Aussage widerspricht dem, setzt aber eine Kernnetz-Anbindung voraus, die nicht belegt ist. Für die Erdgas-Phase gilt: Die Brennstoffzellen reformieren intern, dabei entsteht CO₂.",
+     "begruendung": [
+      "Positionspapier S. 4: Reformation vor Ort angenommen.",
+      "„Wie ein Durchlauferhitzer“: Das CO₂ aus dem Erdgas entsteht trotzdem in Schlüchtern."
+     ],
+     "belege": [
+      "Positionspapier der BI, Stand 11.11.2026, S. 4"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "ja",
+       "text": "BI: Reformierung vor Ort angenommen (Positionspapier S. 4)."
+      },
+      "eigen": {
+       "wert": "stützt die Kritik",
+       "text": "BWWB 19.09.2026 hat das laut BI „angedeutet“."
+      },
+      "wirklichkeit": {
+       "wert": "offen",
+       "relevanz": "relevant",
+       "text": "Ohne Kernnetz-Anschluss bleibt die Frage offen."
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": ""
+      },
+      "weggelassen": [
+       "Kernnetz-Termin"
+      ]
+     }
+    }
+   ],
+   "id": "P043",
+   "nr": 43,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/faktencheck"
+  },
+  {
+   "seite": "Faktencheck",
+   "bereich": "Klima & Energie",
+   "standort": "Schlüchtern",
+   "typ": "Fiktion/Fakt",
+   "fiktion": "„Das Kraftwerk verschwendet Energie.“",
+   "aussage": "„Brennstoffzellen gehören zu den effizientesten Arten, aus Gas Strom zu erzeugen. Sie geben weniger Abwärme ab als ein herkömmliches Kraftwerk.“",
+   "fundstelle": "Faktencheck",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "Gegenüber Gasmotoren richtig (Bloom-SOFC rund 53–65 % elektrisch). Moderne GuD-Kraftwerke erreichen ähnliche Werte. „Weniger Abwärme“ steht im Gegensatz zum Fernwärme-Versprechen von 50 bis 200 MW.",
+     "begruendung": [
+      "Wenn wenig Abwärme entsteht, gibt es auch wenig Fernwärme. Beides gleichzeitig zu versprechen, passt nicht zusammen."
+     ],
+     "belege": [
+      "Schaubilder des Projektierers, „Frag doch mal die Stadt“, KuBe 27.09.2026 (Fotos der BI, quellen/roitman_schaubilder_2026_09_27/), Schaubilder 2 und 4"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "teilweise",
+       "text": "BI: Umweg über Wasserstoff vernichtet Energie (Positionspapier S. 4)."
+      },
+      "eigen": {
+       "wert": "keine",
+       "text": ""
+      },
+      "wirklichkeit": {
+       "wert": "teilweise",
+       "relevanz": "relevant",
+       "text": "Effizienz gegenüber Gasmotor ja."
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": "„Weniger Abwärme“ widerspricht dem Fernwärmeversprechen."
+      },
+      "weggelassen": [
+       "Effizienzverlust bei Wasserstoff-Erzeugung"
+      ]
+     }
+    }
+   ],
+   "id": "P044",
+   "nr": 44,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/faktencheck"
+  },
+  {
+   "seite": "Faktencheck",
+   "bereich": "Klima & Energie",
+   "standort": "beide",
+   "typ": "Fiktion/Fakt",
+   "fiktion": "„Ein Netzanschluss oder Wind, Solar und Speicher würden heute schon reichen.“",
+   "aussage": "„Ein Netzanschluss in dieser Größe steht erst in rund 15 Jahren zur Verfügung.“",
+   "fundstelle": "Faktencheck",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "unbelegt",
+     "kurz": "Siehe Punkt „fester Netzanschluss in rund 15 Jahren“. Kein Beleg des Netzbetreibers.",
+     "begruendung": [],
+     "belege": [],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "teilweise",
+       "text": "BI: Standard sind Wind, PV, Speicher und Netzanschluss (Positionspapier S. 2)."
+      },
+      "eigen": {
+       "wert": "keine",
+       "text": ""
+      },
+      "wirklichkeit": {
+       "wert": "offen",
+       "relevanz": "relevant",
+       "text": "Siehe Punkt 2."
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": ""
+      },
+      "weggelassen": [
+       "Beleg des Netzbetreibers"
+      ]
+     }
+    }
+   ],
+   "id": "P045",
+   "nr": 45,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/faktencheck"
+  },
+  {
+   "seite": "Faktencheck",
+   "bereich": "Geld & Gewerbesteuer",
+   "standort": "Schlüchtern",
+   "typ": "Fiktion/Fakt",
+   "fiktion": "„Die Stadt trägt das Risiko, wenn sich das Kraftwerk nicht rechnet.“",
+   "aussage": "„Das wirtschaftliche Risiko trägt der Investor, nicht die Stadt.“",
+   "fundstelle": "Faktencheck",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "Für die Investition stimmt das. Die Stadt trägt aber Kosten für Verwaltung, externe Anwälte und Gremien, ein Planungskostenvertrag ist erst beauftragt, nicht abgeschlossen. Dazu kommen Risiken für Image, Immobilienwerte und ein mögliches Fernwärmenetz.",
+     "begruendung": [
+      "Amtsblatt 50/2026: Kanzlei Karpenstein Longo Nübel (RA Engel) für die Stadt tätig. Planungskostenvertrag ist Teil der zurückgezogenen Vorlage.",
+      "„Rechnet sich das Kraftwerk nicht, wird es nicht gebaut“: Bis dahin sind Kosten bei der Stadt schon entstanden.",
+      "Wird gebaut und rechnet sich später nicht, kann ein Leerstand oder Rückbaufall entstehen. Ob Rückbausicherheiten vorgesehen sind, ist offen."
+     ],
+     "belege": [
+      "Amtsblatt 50/2026, S. 2–5 (HFA 03.12.2026, geänderter Beschlusstext Grundstücksverkauf) und S. 13 (Stavo 14.12.2026: Vorlage zurückgezogen, neu am 25.01.2027)"
+     ],
+     "fragen": [
+      "Wie hoch sind die bisherigen Kosten der Stadt (Kanzlei, Verwaltung)?",
+      "Sind Rückbausicherheiten vorgesehen?"
+     ],
+     "raster": {
+      "bi": {
+       "wert": "teilweise",
+       "text": "BI: „Drohende Investitionsruine“; Stadt geht mit Ausgaben in Vorleistung."
+      },
+      "eigen": {
+       "wert": "deckt sich",
+       "text": "Rede 07.09.2026: Stadt beteiligt sich nicht an Investitionskosten."
+      },
+      "wirklichkeit": {
+       "wert": "teilweise",
+       "relevanz": "relevant",
+       "text": "Investition beim Investor; Vorleistungen der Stadt real."
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": ""
+      },
+      "weggelassen": [
+       "Kanzlei- und Verwaltungskosten",
+       "Rückbau"
+      ]
+     }
+    }
+   ],
+   "id": "P046",
+   "nr": 46,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/faktencheck"
+  },
+  {
+   "seite": "Faktencheck",
+   "bereich": "Geld & Gewerbesteuer",
+   "standort": "Schlüchtern",
+   "typ": "Behauptung",
+   "fiktion": null,
+   "aussage": "„Die Planrechnung liegt der Stadt vor. Sie kann jederzeit eigene Berechnungen anstellen.“",
+   "fundstelle": "Faktencheck",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "Eine Planrechnung ist nicht öffentlich. Bekannt ist nur die „indikative“ Rechnung auf Schaubild 3. Die von der Stavo beauftragte belastbare Bewertung liegt nicht vor.",
+     "begruendung": [
+      "Stavo 07.09.2026, Beschlusspunkt 10: belastbare wirtschaftliche und steuerliche Bewertung."
+     ],
+     "belege": [
+      "Amtsblatt 40/2026, S. 20–23 (Stavo 07.09.2026, Beschlusspunkte 1–10)",
+      "Schaubilder des Projektierers, „Frag doch mal die Stadt“, KuBe 27.09.2026 (Fotos der BI, quellen/roitman_schaubilder_2026_09_27/), Schaubild 3"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "nicht zutreffend",
+       "text": ""
+      },
+      "eigen": {
+       "wert": "keine",
+       "text": ""
+      },
+      "wirklichkeit": {
+       "wert": "teilweise",
+       "relevanz": "relevant",
+       "text": "Nur indikative Rechnung öffentlich."
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": ""
+      },
+      "weggelassen": [
+       "Belastbare Bewertung (Beschluss 07.09.2026, Nr. 10) fehlt"
+      ]
+     }
+    }
+   ],
+   "id": "P047",
+   "nr": 47,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/faktencheck"
+  },
+  {
+   "seite": "Faktencheck",
+   "bereich": "Betreiber & Projektierer",
+   "standort": "Schlüchtern",
+   "typ": "Fiktion/Fakt",
+   "fiktion": "„Ein Immobilienentwickler ohne Kraftwerkserfahrung soll das Kraftwerk betreiben.“",
+   "aussage": "„Gebaut und betrieben wird das Kraftwerk von einem Energieversorger.“",
+   "fundstelle": "Faktencheck",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "unbelegt",
+     "kurz": "Es gibt keinen Betreiber. Die Ankündigung „bis Mitte Oktober 2026“ wurde nicht eingehalten. Die Seite selbst schreibt: Ein Betreiber könne erst nach Machbarkeitsstudie verbindlich anbieten.",
+     "begruendung": [
+      "Anzeige 19.09.2026: Betreiber „schätzungsweise bis Mitte Oktober“.",
+      "Stand 30.12.2026: kein Betreiber genannt (auch für Birstein: „Gespräche laufen“).",
+      "Die Formulierung im Präsens („wird gebaut und betrieben“) suggeriert eine Festlegung, die es nicht gibt."
+     ],
+     "belege": [
+      "Anzeige der Stadt im BWWB 19.09.2026 „Der Anfang ist gemacht“ (Fragen und Antworten, quellen/stadt_anzeige_2026_09_19/)",
+      "frankcube.de, Abzug 30.12.2026, Faktencheck (Begründung)"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "teilweise",
+       "text": "BI: keine Erfahrung in Planung oder Betrieb von Kraftwerken (Positionspapier S. 5); dass er selbst betreiben soll, sagt die BI nicht."
+      },
+      "eigen": {
+       "wert": "früher anders",
+       "text": "19.09.2026: Betreiber bis Mitte Oktober angekündigt."
+      },
+      "wirklichkeit": {
+       "wert": "offen",
+       "relevanz": "relevant",
+       "text": "Kein Betreiber."
+      },
+      "argumentation": {
+       "wert": "Scheinargument",
+       "text": "Widerlegt eine Behauptung, die so nicht aufgestellt wurde, und verdeckt, dass es keinen Betreiber gibt."
+      },
+      "weggelassen": [
+       "Nicht eingehaltene Ankündigung"
+      ]
+     }
+    }
+   ],
+   "id": "P048",
+   "nr": 48,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/faktencheck"
+  },
+  {
+   "seite": "Faktencheck",
+   "bereich": "Betreiber & Projektierer",
+   "standort": "beide",
+   "typ": "Behauptung",
+   "fiktion": null,
+   "aussage": "„Dr. David Roitman, seit 2003 in der Immobilienbranche und seit 2012 mit eigenen Unternehmen. Er war nie insolvent, keine seiner Gesellschaften war je insolvent, und alle angekündigten Projekte wurden umgesetzt.“",
+   "fundstelle": "Faktencheck",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "nicht prüfbar",
+     "kurz": "Selbstauskunft. Insolvenzfreiheit lässt sich über das Insolvenzregister nur eingeschränkt prüfen; „alle angekündigten Projekte umgesetzt“ ist nicht nachprüfbar. Kraftwerkserfahrung wird nicht behauptet.",
+     "begruendung": [
+      "Die Aussage bestätigt indirekt den Kritikpunkt: Erfahrung im Kraftwerksbau oder -betrieb wird nicht genannt.",
+      "Projektgesellschaften mit 25.000 € Stammkapital (laut BBB/Vorsprung 10.09.2026)."
+     ],
+     "belege": [
+      "quellen/vorsprung_2026_09_10_bbb_neuroth_zerlegt_plaene.md",
+      "Insolvenzbekanntmachungen: www.insolvenzbekanntmachungen.de (noch zu prüfen)"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "ja",
+       "text": "BI: keine Kraftwerkserfahrung, Stammkapital 25.000 € (Positionspapier S. 5)."
+      },
+      "eigen": {
+       "wert": "keine",
+       "text": ""
+      },
+      "wirklichkeit": {
+       "wert": "offen",
+       "relevanz": "wenig relevant",
+       "text": "Selbstauskunft."
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": "Kraftwerkserfahrung wird nicht behauptet."
+      },
+      "weggelassen": [
+       "Kraftwerkserfahrung"
+      ]
+     }
+    }
+   ],
+   "id": "P049",
+   "nr": 49,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/faktencheck"
+  },
+  {
+   "seite": "Faktencheck",
+   "bereich": "Verfahren & Transparenz",
+   "standort": "Schlüchtern",
+   "typ": "Fiktion/Fakt",
+   "fiktion": "„Die Entscheidung ist längst gefallen.“",
+   "aussage": "„Entschieden wird erst, wenn alle Gutachten vorliegen.“",
+   "fundstelle": "Faktencheck",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "Formal richtig für den Satzungsbeschluss. Vorentscheidungen fallen aber schon jetzt: Prüfauftrag (07.09.2026), Grundstücksverkauf mit Exklusivrecht (geplant 25.01.2027), Änderung des Flächennutzungsplans.",
+     "begruendung": [
+      "Stavo 14.12.2026: Gaskraftwerk-Kommission 25:0:4; FNP-Änderung in den Bauausschuss 20:8:2.",
+      "„Wer die Gutachten stoppen will, verhindert die Antworten“: Die BI fordert, die Prüfung zu beenden, weil sie Ausschlussgründe schon jetzt sieht. Das ist eine politische Position, keine Verhinderung von Antworten."
+     ],
+     "belege": [
+      "Amtsblatt 50/2026, S. 2–5 (HFA 03.12.2026, geänderter Beschlusstext Grundstücksverkauf) und S. 13 (Stavo 14.12.2026: Vorlage zurückgezogen, neu am 25.01.2027)",
+      "Positionspapier der BI, Stand 11.11.2026, S. 1"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "teilweise",
+       "text": "BI: BM treibt das Projekt „mit dem festen Ziel einer Umsetzung“ voran (Positionspapier S. 2)."
+      },
+      "eigen": {
+       "wert": "stützt die Kritik",
+       "text": "Unterstützer-PM 04.09.2026 vor dem ersten Bürgerdialog."
+      },
+      "wirklichkeit": {
+       "wert": "teilweise",
+       "relevanz": "relevant",
+       "text": "Formal offen, politisch vorgeprägt."
+      },
+      "argumentation": {
+       "wert": "Scheinargument",
+       "text": "Wer Prüfung ablehnt, „verhindert Antworten“: Kritik wird als Blockade umgedeutet."
+      },
+      "weggelassen": [
+       "Planungshoheit der Stadt",
+       "Vorentscheidungen"
+      ]
+     }
+    }
+   ],
+   "id": "P050",
+   "nr": 50,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/faktencheck"
+  },
+  {
+   "seite": "Rechenzentrum Birstein",
+   "bereich": "Birstein",
+   "standort": "Birstein",
+   "typ": "Fiktion/Fakt",
+   "fiktion": "„Das Rechenzentrum verbraucht unser Trinkwasser.“",
+   "aussage": "„Höchstens 10.000 m³ im Jahr. Freiwillig zugesagt, vertraglich festgeschrieben.“",
+   "fundstelle": "Rechenzentrum Birstein",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "nicht prüfbar",
+     "kurz": "Laut Seite im städtebaulichen Vertrag mit Birstein geregelt; der Vertrag liegt der BI nicht vor. Die Seite verweist auf die Birsteiner Nachrichten KW 30/2026.",
+     "begruendung": [
+      "Quelle zum Abgleich: Birsteiner Nachrichten KW 30/2026 (Link auf frankcube.de)."
+     ],
+     "belege": [
+      "https://www.birstein.de/eigene_dateien/rathaus-verwaltung/birsteiner_nachrichten/2018/birsteinernachrichtenkw30_2026.pdf"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "nicht zutreffend",
+       "text": "Birstein-Kritik, nicht Thema der BI Schlüchtern."
+      },
+      "eigen": {
+       "wert": "unbekannt",
+       "text": ""
+      },
+      "wirklichkeit": {
+       "wert": "offen",
+       "relevanz": "wenig relevant",
+       "text": "Vertrag liegt nicht vor."
+      },
+      "argumentation": {
+       "wert": "sauber",
+       "text": ""
+      },
+      "weggelassen": []
+     }
+    }
+   ],
+   "id": "P051",
+   "nr": 51,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/rechenzentrum-birstein"
+  },
+  {
+   "seite": "Rechenzentrum Birstein",
+   "bereich": "Birstein",
+   "standort": "Birstein",
+   "typ": "Fiktion/Fakt",
+   "fiktion": "„Das Baurecht steht auf der Kippe.“",
+   "aussage": "„Der Bebauungsplan ist seit Juli 2026 rechtskräftig.“",
+   "fundstelle": "Rechenzentrum Birstein",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "nicht prüfbar",
+     "kurz": "Plausibel (Birstein hat am 11.06.2026 das Bürgerbegehren abgelehnt). Bekanntmachung noch nicht von der BI geprüft.",
+     "begruendung": [
+      "hessenschau 12.06.2026: Gemeindevertretung Birstein lehnt Bürgerbegehren ab."
+     ],
+     "belege": [
+      "Projektnotiz Zeitachse, hessenschau 12.06.2026"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "nicht zutreffend",
+       "text": ""
+      },
+      "eigen": {
+       "wert": "unbekannt",
+       "text": ""
+      },
+      "wirklichkeit": {
+       "wert": "offen",
+       "relevanz": "wenig relevant",
+       "text": ""
+      },
+      "argumentation": {
+       "wert": "sauber",
+       "text": ""
+      },
+      "weggelassen": []
+     }
+    }
+   ],
+   "id": "P052",
+   "nr": 52,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/rechenzentrum-birstein"
+  },
+  {
+   "seite": "Rechenzentrum Birstein",
+   "bereich": "Birstein",
+   "standort": "beide",
+   "typ": "Zahl",
+   "fiktion": null,
+   "aussage": "„Bis zu 20 Mio. € Wärme- und Klimafonds für die Gemeinde Birstein.“",
+   "fundstelle": "Rechenzentrum Birstein",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "„Bis zu“ ist ein Höchstbetrag, gezahlt in Jahresanteilen. Bedingungen und Mindestbetrag sind nicht genannt. Für Schlüchtern ist kein vergleichbarer Fonds zugesagt, obwohl dort Kraftwerk und Abgase stehen.",
+     "begruendung": [
+      "GNZ 26.08.2026: Für Schlüchtern war ein Fonds „angedacht“ (BM). Auf frankcube.de fehlt er für Schlüchtern.",
+      "Birstein bekommt Fonds und Rechenzentrum, Schlüchtern die Emissionen (Einschätzung der BI)."
+     ],
+     "belege": [
+      "GNZ 26.08.2026 „750 Mio. Kraftwerk“",
+      "GNZ 16.12.2026 „Investor hält an Birstein fest“ (indirekte Rede, kaum wörtliche Zitate)"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "nicht zutreffend",
+       "text": ""
+      },
+      "eigen": {
+       "wert": "früher anders",
+       "text": "Für Schlüchtern war ein Fonds „angedacht“ (GNZ 26.08.2026)."
+      },
+      "wirklichkeit": {
+       "wert": "teilweise",
+       "relevanz": "relevant",
+       "text": "Höchstbetrag."
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": ""
+      },
+      "weggelassen": [
+       "Kein Fonds für Schlüchtern"
+      ]
+     }
+    }
+   ],
+   "id": "P053",
+   "nr": 53,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/rechenzentrum-birstein"
+  },
+  {
+   "seite": "Rechenzentrum Birstein",
+   "bereich": "Birstein",
+   "standort": "Birstein",
+   "typ": "Zahl",
+   "fiktion": null,
+   "aussage": "„Rechenzentrum: 200 MVA Anschlussleistung, 160 MW IT-Leistung, Inbetriebnahme Mitte bis Ende 2029.“",
+   "fundstelle": "Rechenzentrum Birstein",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "Andere Quellen nannten bis zu 200 MW IT-Leistung. 2029 liegt vor dem Kraftwerk (Bau ab 2028, rund zwei Jahre). Woher kommt der Strom bis dahin?",
+     "begruendung": [
+      "Energie & Management 28.08.2026: bis 200 MW IT auf 11 ha.",
+      "Kraftwerk: Bau frühestens nach BImSchG-Genehmigung; Antrag laut Beschlussentwurf bis 01.10.2028."
+     ],
+     "belege": [
+      "Energie & Management 28.08.2026",
+      "Amtsblatt 50/2026, S. 2–5 (HFA 03.12.2026, geänderter Beschlusstext Grundstücksverkauf) und S. 13 (Stavo 14.12.2026: Vorlage zurückgezogen, neu am 25.01.2027)"
+     ],
+     "fragen": [
+      "Wie wird das Rechenzentrum zwischen 2029 und Fertigstellung des Kraftwerks versorgt?"
+     ],
+     "raster": {
+      "bi": {
+       "wert": "nicht zutreffend",
+       "text": ""
+      },
+      "eigen": {
+       "wert": "früher anders",
+       "text": "E&M 28.08.2026: bis 200 MW IT."
+      },
+      "wirklichkeit": {
+       "wert": "teilweise",
+       "relevanz": "relevant",
+       "text": ""
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": ""
+      },
+      "weggelassen": [
+       "Versorgung 2029 bis Kraftwerksbau"
+      ]
+     }
+    }
+   ],
+   "id": "P054",
+   "nr": 54,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/rechenzentrum-birstein"
+  },
+  {
+   "seite": "Rechenzentrum Birstein",
+   "bereich": "Birstein",
+   "standort": "Birstein",
+   "typ": "Fiktion/Fakt",
+   "fiktion": "„Das Rechenzentrum läuft mit Gas und Kohlestrom.“",
+   "aussage": "„Das Rechenzentrum läuft mit 65 % Windstrom, höchstens 35 % Erdgas, Kohlestrom: null.“",
+   "fundstelle": "Rechenzentrum Birstein",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "Siehe Punkt Energiemix. Die Gasobergrenze soll im Birsteiner Vertrag stehen; die Windmenge und die Herkunft sind nicht belegt.",
+     "begruendung": [],
+     "belege": [
+      "frankcube.de, Abzug 30.12.2026, Rechenzentrum_Birstein"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "nicht zutreffend",
+       "text": ""
+      },
+      "eigen": {
+       "wert": "früher anders",
+       "text": "Stadt 19.09.2026: fossiler Anteil rund 40 % „gilt auch für das geplante Rechenzentrum“."
+      },
+      "wirklichkeit": {
+       "wert": "offen",
+       "relevanz": "relevant",
+       "text": ""
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": ""
+      },
+      "weggelassen": [
+       "Netzbezug mit Kohleanteil"
+      ]
+     }
+    }
+   ],
+   "id": "P055",
+   "nr": 55,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/rechenzentrum-birstein"
+  },
+  {
+   "seite": "Chancen",
+   "bereich": "Geld & Gewerbesteuer",
+   "standort": "Schlüchtern",
+   "typ": "Werturteil",
+   "fiktion": null,
+   "aussage": "„Auch ein Nein hat einen Preis. Schlüchtern: Mindestens 15 Mio. € garantierte Einnahmen in 15 Jahren, rund 6 Mio. € Kaufpreis über Bodenrichtwert, 50 bis 60 Arbeitsplätze.“",
+   "fundstelle": "Chancen",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "irreführend",
+     "kurz": "Stellt unbelegte Zusagen als sichere Einnahmen dar. Die Garantie steht nicht im veröffentlichten Beschlusstext, der Kaufpreis ist nicht beziffert, ein Betreiber fehlt. Die Kosten eines Ja (CO₂, Stadtbild, Immobilienwerte, städtische Vorleistungen) fehlen.",
+     "begruendung": [
+      "Siehe Punkte Einnahmegarantie, Kaufpreis, Arbeitsplätze.",
+      "Das Sharepic auf der Seite „Mitmachen“ nennt „rund 20 Mio. € Mehreinnahmen“; hier sind es 15 Mio. plus 6 Mio. Woher die 20 Mio. stammen, ist nicht erklärt."
+     ],
+     "belege": [
+      "Amtsblatt 50/2026, S. 2–5 (HFA 03.12.2026, geänderter Beschlusstext Grundstücksverkauf) und S. 13 (Stavo 14.12.2026: Vorlage zurückgezogen, neu am 25.01.2027)",
+      "frankcube.de, Abzug 30.12.2026, Mitmachen (Sharepic)"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "nicht zutreffend",
+       "text": ""
+      },
+      "eigen": {
+       "wert": "früher anders",
+       "text": "Früher 3,5 Mio. €/Jahr für 30 Jahre (> 100 Mio.); jetzt 15 Mio. in 15 Jahren."
+      },
+      "wirklichkeit": {
+       "wert": "offen",
+       "relevanz": "relevant",
+       "text": "Zusagen unbelegt."
+      },
+      "argumentation": {
+       "wert": "Scheinargument",
+       "text": "Unsichere Zusagen werden als sicherer Verlust bei einem Nein dargestellt."
+      },
+      "weggelassen": [
+       "Kosten eines Ja",
+       "Verkauf nicht beschlossen"
+      ]
+     }
+    }
+   ],
+   "id": "P056",
+   "nr": 56,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/chancen"
+  },
+  {
+   "seite": "Chancen",
+   "bereich": "Betreiber & Projektierer",
+   "standort": "Schlüchtern",
+   "typ": "Behauptung",
+   "fiktion": null,
+   "aussage": "„Die Planung bis zur Entscheidung der Stadt bezahlt der Vorhabenträger.“",
+   "fundstelle": "Chancen",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "Ein Planungskostenvertrag ist Teil der zurückgezogenen Beschlussvorlage, also noch nicht abgeschlossen. Kosten der Stadt (Kanzlei, Verwaltung, Gremien) sind bereits entstanden.",
+     "begruendung": [
+      "Amtsblatt 50/2026, Beschlussentwurf Nr. 7: Magistrat soll einen Planungskostenvertrag nach § 11 BauGB verhandeln."
+     ],
+     "belege": [
+      "Amtsblatt 50/2026, S. 2–5 (HFA 03.12.2026, geänderter Beschlusstext Grundstücksverkauf) und S. 13 (Stavo 14.12.2026: Vorlage zurückgezogen, neu am 25.01.2027)"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "nicht zutreffend",
+       "text": ""
+      },
+      "eigen": {
+       "wert": "deckt sich",
+       "text": "Rede 07.09.2026: Erschließung trägt der Investor."
+      },
+      "wirklichkeit": {
+       "wert": "teilweise",
+       "relevanz": "relevant",
+       "text": ""
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": ""
+      },
+      "weggelassen": [
+       "Bisherige Kosten der Stadt"
+      ]
+     }
+    }
+   ],
+   "id": "P057",
+   "nr": 57,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/chancen"
+  },
+  {
+   "seite": "Kritik",
+   "bereich": "Verfahren & Transparenz",
+   "standort": "beide",
+   "typ": "Werturteil",
+   "fiktion": null,
+   "aussage": "„Warum soll eine ordentliche Prüfung gestoppt werden, bevor ihre Ergebnisse vorliegen? Wer die Prüfung stoppt, verhindert diese Antworten.“",
+   "fundstelle": "Kritik",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "irreführend",
+     "kurz": "Rhetorische Frage, die Kritikern Blockade unterstellt. Die Stadt kann ein Vorhaben jederzeit ablehnen, etwa weil es nicht zu Leitbild, Luftkurort und Klimazielen passt. Dafür braucht es kein Gutachten des Vorhabenträgers.",
+     "begruendung": [
+      "Kommunale Planungshoheit: Die Stadt ist nicht verpflichtet, einen Bebauungsplan für ein privates Vorhaben aufzustellen (§ 1 Abs. 3 BauGB, kein Anspruch auf Planung).",
+      "Die Prüfung kostet die Stadt Geld und Verwaltungskapazität (Kanzlei, Kommission)."
+     ],
+     "belege": [
+      "BauGB § 1 Abs. 3",
+      "Amtsblatt 50/2026, S. 2–5 (HFA 03.12.2026, geänderter Beschlusstext Grundstücksverkauf) und S. 13 (Stavo 14.12.2026: Vorlage zurückgezogen, neu am 25.01.2027)"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "ja",
+       "text": "BI fordert: weitere Begutachtung sofort stoppen (Positionspapier S. 1)."
+      },
+      "eigen": {
+       "wert": "keine",
+       "text": ""
+      },
+      "wirklichkeit": {
+       "wert": "teilweise",
+       "relevanz": "relevant",
+       "text": "Die Forderung gibt es; die Deutung als Blockade nicht."
+      },
+      "argumentation": {
+       "wert": "Scheinargument",
+       "text": "Unterstellt Kritikern, keine Antworten zu wollen."
+      },
+      "weggelassen": [
+       "Ablehnung ist ohne Gutachten zulässig (Planungshoheit)"
+      ]
+     }
+    }
+   ],
+   "id": "P058",
+   "nr": 58,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/kritik"
+  },
+  {
+   "seite": "Kritik",
+   "bereich": "Geld & Gewerbesteuer",
+   "standort": "Schlüchtern",
+   "typ": "Werturteil",
+   "fiktion": null,
+   "aussage": "„Andere Ideen, die Einnahmen in dieser Höhe bringen, gibt es bisher nicht.“",
+   "fundstelle": "Kritik",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "irreführend",
+     "kurz": "Unbelegte Pauschalaussage. Die Einnahmen selbst sind nicht gesichert (Betreiber fehlt). Andere Gewerbeansiedlungen auf derselben Fläche werden nicht verglichen.",
+     "begruendung": [],
+     "belege": [],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "nicht zutreffend",
+       "text": ""
+      },
+      "eigen": {
+       "wert": "keine",
+       "text": ""
+      },
+      "wirklichkeit": {
+       "wert": "offen",
+       "relevanz": "relevant",
+       "text": ""
+      },
+      "argumentation": {
+       "wert": "Scheinargument",
+       "text": "Alternativlosigkeit wird behauptet."
+      },
+      "weggelassen": [
+       "Andere Nutzungen der Fläche"
+      ]
+     }
+    }
+   ],
+   "id": "P059",
+   "nr": 59,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/kritik"
+  },
+  {
+   "seite": "Kritik",
+   "bereich": "Verfahren & Transparenz",
+   "standort": "Schlüchtern",
+   "typ": "Werturteil",
+   "fiktion": null,
+   "aussage": "„Methode Offenes als Tatsache: Es heißt, ein wirtschaftlicher Betrieb sei nicht zu erwarten, es drohe „ein unrentables Fehlinvestment“. Eine Zahl oder eine Quelle wird dafür nicht genannt.“",
+   "fundstelle": "Kritik",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "Teilweise berechtigt: Die BI-Aussage „höchstwahrscheinlich unrentabel“ ist eine Einschätzung ohne eigene Rechnung. Umgekehrt stellt die Seite selbst Offenes als Tatsache dar (Einnahmegarantie, Betreiber, 35 %).",
+     "begruendung": [
+      "Positionspapier S. 1: „Drohende Investitionsruine … höchstwahrscheinlich unrentabel“.",
+      "Empfehlung: Rentabilitätskritik mit Zahlen belegen oder als Einschätzung kennzeichnen."
+     ],
+     "belege": [
+      "Positionspapier der BI, Stand 11.11.2026, S. 1"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "ja",
+       "text": "BI: „höchstwahrscheinlich unrentabel“, „Investitionsruine“ (Positionspapier S. 1)."
+      },
+      "eigen": {
+       "wert": "keine",
+       "text": ""
+      },
+      "wirklichkeit": {
+       "wert": "teilweise",
+       "relevanz": "relevant",
+       "text": "BI-Aussage ist eine Einschätzung ohne Rechnung."
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": "Wirft der BI vor, was die Seite selbst tut."
+      },
+      "weggelassen": []
+     }
+    }
+   ],
+   "id": "P060",
+   "nr": 60,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/kritik"
+  },
+  {
+   "seite": "Kritik",
+   "bereich": "Verfahren & Transparenz",
+   "standort": "Schlüchtern",
+   "typ": "Werturteil",
+   "fiktion": null,
+   "aussage": "„Methode Halbwahrheit: Es heißt, das Kraftwerk verursache viel klimaschädliches CO₂. Nicht erwähnt wird: Das Kraftwerk läuft nur etwa 35 % des Jahres …“",
+   "fundstelle": "Kritik",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "widersprüchlich",
+     "kurz": "Die Planer selbst nannten 188.000 t CO₂ pro Jahr (19.09.2026) bzw. 720.000 t in vier Jahren (Schaubild 9). Diese Zahl berücksichtigt den geplanten Betrieb bereits. Der Vorwurf der Halbwahrheit trifft die Kritik daher nicht.",
+     "begruendung": [
+      "„Viel CO₂“ ist mit 188.000 t/Jahr belegt: etwa das Vierfache der Emissionen des Frankfurter Kreuzes (Rechnung der BI)."
+     ],
+     "belege": [
+      "Anzeige der Stadt im BWWB 19.09.2026 „Der Anfang ist gemacht“ (Fragen und Antworten, quellen/stadt_anzeige_2026_09_19/)",
+      "Schaubilder des Projektierers, „Frag doch mal die Stadt“, KuBe 27.09.2026 (Fotos der BI, quellen/roitman_schaubilder_2026_09_27/), Schaubild 9"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "ja",
+       "text": "BI: „Massiver CO₂-Ausstoß“ (Positionspapier S. 1, 4)."
+      },
+      "eigen": {
+       "wert": "stützt die Kritik",
+       "text": "Planer selbst: 188.000 t/Jahr."
+      },
+      "wirklichkeit": {
+       "wert": "stimmt nicht",
+       "relevanz": "relevant",
+       "text": "Vorwurf trifft nicht."
+      },
+      "argumentation": {
+       "wert": "Scheinargument",
+       "text": ""
+      },
+      "weggelassen": [
+       "188.000 t/Jahr"
+      ]
+     }
+    }
+   ],
+   "id": "P061",
+   "nr": 61,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/kritik"
+  },
+  {
+   "seite": "Kritik",
+   "bereich": "Verfahren & Transparenz",
+   "standort": "Schlüchtern",
+   "typ": "Werturteil",
+   "fiktion": null,
+   "aussage": "„Methode Selektive Wahrnehmung: Erst heißt es, viele Fragen seien noch offen. Dann: „Weitere Informationen benötigen wir gar nicht.“ … In Schlüchtern gab es gleich zu Beginn zwei Informationsveranstaltungen.“",
+   "fundstelle": "Kritik",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "Fundstelle des Zitats nicht genannt. Beide Haltungen schließen sich nicht aus: Man kann offene Fragen benennen und trotzdem schon genug Ausschlussgründe sehen. Zu den Infoabenden siehe Punkt „gleich zu Beginn“.",
+     "begruendung": [],
+     "belege": [],
+     "fragen": [
+      "Wo genau steht „Weitere Informationen benötigen wir gar nicht“?"
+     ],
+     "raster": {
+      "bi": {
+       "wert": "unbekannt",
+       "text": "Fundstelle des Zitats unbekannt."
+      },
+      "eigen": {
+       "wert": "keine",
+       "text": ""
+      },
+      "wirklichkeit": {
+       "wert": "offen",
+       "relevanz": "wenig relevant",
+       "text": ""
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": ""
+      },
+      "weggelassen": [
+       "Fundstelle"
+      ]
+     }
+    }
+   ],
+   "id": "P062",
+   "nr": 62,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/kritik"
+  },
+  {
+   "seite": "Mitmachen",
+   "bereich": "Geld & Gewerbesteuer",
+   "standort": "Schlüchtern",
+   "typ": "Werturteil",
+   "fiktion": null,
+   "aussage": "Sharepic „Kraftwerk Schlüchtern, fünf Fakten“: „Rund 20 Mio. € Mehreinnahmen für Schlüchtern. 50 bis 60 Arbeitsplätze. Läuft nur etwa 35 % des Jahres.“",
+   "fundstelle": "Mitmachen",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "irreführend",
+     "kurz": "Bündelt unbelegte Planwerte als „Fakten“ zum Weiterleiten. Die 20 Mio. € werden nirgends hergeleitet.",
+     "begruendung": [
+      "Vermutlich 15 Mio. € Garantie + 6 Mio. € Kaufpreis-Aufschlag ≈ 21 Mio. €. Beide Werte sind unbelegt (siehe dort)."
+     ],
+     "belege": [
+      "frankcube.de, Abzug 30.12.2026, Mitmachen"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "nicht zutreffend",
+       "text": ""
+      },
+      "eigen": {
+       "wert": "früher anders",
+       "text": "Mehreinnahmen früher > 100 Mio. € in 30 Jahren."
+      },
+      "wirklichkeit": {
+       "wert": "offen",
+       "relevanz": "relevant",
+       "text": ""
+      },
+      "argumentation": {
+       "wert": "Scheinargument",
+       "text": "Planwerte als „Fakten“ zum Weiterleiten."
+      },
+      "weggelassen": []
+     }
+    }
+   ],
+   "id": "P063",
+   "nr": 63,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/mitmachen"
+  },
+  {
+   "seite": "Aktuelles",
+   "bereich": "Wasser",
+   "standort": "Schlüchtern",
+   "typ": "Zahl",
+   "fiktion": null,
+   "aussage": "Meldung 05.12.2026: „Planungsstand Kraftwerk: höchstens 3.000 m³ Wasser pro Jahr.“",
+   "fundstelle": "Aktuelles",
+   "ki": [
+    {
+     "zeit": "2026-12-30T23:00:00+01:00",
+     "modell": "Claude Opus 5.5 (Ersteinschätzung im Projekt)",
+     "art": "Ersteinschätzung",
+     "bewertung": "braucht Einordnung",
+     "kurz": "Siehe Punkt Wassermenge. Die Meldungen stehen fest im Quelltext; die Meldungs-Datenbank war am 30.12.2026 leer.",
+     "begruendung": [],
+     "belege": [
+      "frankcube.de, Abzug 30.12.2026, Aktuelles (news_im_Quelltext.json)"
+     ],
+     "fragen": [],
+     "raster": {
+      "bi": {
+       "wert": "nicht zutreffend",
+       "text": ""
+      },
+      "eigen": {
+       "wert": "früher anders",
+       "text": "Siehe Punkt 8."
+      },
+      "wirklichkeit": {
+       "wert": "offen",
+       "relevanz": "relevant",
+       "text": ""
+      },
+      "argumentation": {
+       "wert": "einseitig",
+       "text": ""
+      },
+      "weggelassen": []
+     }
+    }
+   ],
+   "id": "P064",
+   "nr": 64,
+   "status": "KI bewertet",
+   "notizen": [],
+   "redaktion": null,
+   "tags": [],
+   "quelle_url": "https://frankcube.de/aktuelles"
+  }
+ ],
+ "sets": []
+}
