@@ -122,6 +122,20 @@ label.datei input{max-width:200px}
 .folie h4{margin:.6em 0 .2em;font-size:15px;color:var(--gruen);text-transform:none}
 .folie .belege{font-size:13px;color:#5d6661}
 .folie .rz{border-color:#dfe4dc}
+.screen{margin:8px 0 6px;border:1px solid #d9ded6;border-radius:8px;background:#f6f7f4;padding:6px}
+.screen img{display:block;width:100%;max-height:340px;object-fit:contain;cursor:zoom-in;border-radius:4px}
+.screen.gross img{max-height:none;cursor:zoom-out}
+.screen figcaption{font-size:12px;color:#6b726e;margin-top:4px}
+.knopfreihe.klein{margin:0 0 10px}.knopfreihe.klein button,.datei{font-size:13px;padding:5px 10px}
+.datei{display:inline-block;border:1px solid #c9cfc6;border-radius:6px;cursor:pointer;background:#fff}
+.screen-gross{flex:1;display:flex;align-items:center;justify-content:center;min-height:0;margin:10px 0}
+.screen-gross img{max-width:100%;max-height:calc(100vh - 230px);object-fit:contain;border:1px solid #d9ded6;border-radius:8px;box-shadow:0 6px 24px rgba(0,0,0,.12)}
+.folie .zwei{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px;align-items:start}
+@media(max-width:900px){.folie .zwei{grid-template-columns:minmax(0,1fr)}}
+.screen-klein{width:100%;max-height:42vh;object-fit:contain;object-position:left top;border:1px solid #d9ded6;border-radius:6px;margin-bottom:12px;background:#f6f7f4}
+.folie .zitat.klein{font-size:clamp(17px,1.9vw,24px)}
+.bewertung-kopf{font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#5d6661;margin-bottom:6px}
+.folie .rechts .fazit{margin-top:10px}
 .folie .quelle-fuss{margin-top:auto;padding-top:14px;font-size:12px;color:#8a908c}
 .uebersicht{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
 .uebersicht button{display:flex;flex-direction:column;align-items:flex-start;gap:6px;text-align:left;padding:10px 12px;height:auto;min-height:110px;border-top:6px solid var(--farbe);border-radius:6px;background:#fff;color:#232826}
@@ -136,5 +150,6 @@ label.datei input{max-width:200px}
   .praes-leiste{display:none}
   .folien{display:block;overflow:visible}
   .folie{break-after:page;min-height:auto;overflow:visible;padding:12mm 14mm}
+  .screen-gross img{max-height:150mm}.screen-klein{max-height:80mm}
   @page{size:A4 landscape;margin:0}
 }

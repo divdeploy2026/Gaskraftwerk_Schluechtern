@@ -59,6 +59,24 @@ Prüfraster je Karte:
 4. Karten auswählen (Häkchen), als Set speichern, „Präsentieren“. Drucken ergibt A4 quer, eine Karte pro Seite.
 5. Export: Markdown für Texte, JSON zur Sicherung oder Weitergabe (Import ebenfalls dort).
 
+## Screenshots
+
+Jede Karte zeigt den Original-Screenshot der Aussage von frankcube.de, die Stelle ist gelb
+markiert (`app/static/screens/`, aufgenommen am 31.12.2026; die Karten zum Bild
+„Fiktion / Wirklichkeit“ zeigen das Bild selbst mit Markierung). In der Präsentation kommt
+mit „Screenshot zuerst“ pro Karte erst der Screenshot groß, danach die Folie mit kleinem
+Screenshot, Aussage und Bewertung daneben. In der Karte kann ein eigener Screenshot
+eingesetzt werden (wird in den Daten gespeichert).
+
+Neu aufnehmen: `node werkzeuge/screenshots.js daten/behauptungen_seed.json app/static/screens`
+(Playwright mit Chromium), danach `python3 werkzeuge/build_seed.py`.
+
+## Neue Karten in einen bestehenden Arbeitsstand
+
+Beim Start übernimmt der Server neue Karten und fehlende Screenshots aus
+`daten/behauptungen_seed.json` in den Arbeitsstand. Vorhandene Karten mit Notizen und
+Bewertungen bleiben, wie sie sind (erkannt am Wortlaut der Aussage).
+
 ## Inhalte neu erzeugen
 
 `python3 werkzeuge/build_seed.py` baut `daten/behauptungen_seed.json` aus den Definitionen in

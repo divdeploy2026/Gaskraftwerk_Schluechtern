@@ -570,6 +570,134 @@ p("Aktuelles", "Wasser", "Meldung 05.12.2026: „Planungsstand Kraftwerk: höchs
   "Siehe Punkt Wassermenge. Die Meldungen stehen fest im Quelltext; die Meldungs-Datenbank war am 30.12.2026 leer.",
   [], [FC + ", Aktuelles (news_im_Quelltext.json)"], typ="Zahl")
 
+# ---------------------------------------------------------------- Bild „Fiktion / Wirklichkeit“ (Faktencheck-Seite)
+BW = "Bild Fiktion/Wirklichkeit"
+BILD = "frankcube.de, Faktencheck: Bild „Fiktion / Wirklichkeit“ (fiktion-wirklichkeit.jpg, laut Impressum „Illustrationen“)"
+PFW = "Prüfung „Fiktion vs. Wirklichkeit“ der BI, 30.12.2026 (socialmedia-posts/pruefung_fiktion_wirklichkeit/)"
+LOGO = "Logo der BI (schwarze Wolken als Symbol für Abgase)"
+
+p(FK, BW, "Bild, linke Seite „FIKTION – Das Schreckensbild“: ✗ „Dichte, braune Rauchwolken“.",
+  "irreführend",
+  "Die BI hat nie von braunen oder dichten Rauchwolken gesprochen. Das Bild unterstellt eine Aussage, die es so nicht gab, und widerlegt dann diese selbst gebaute Aussage (Strohmann).",
+  ["Positionspapier 11.11.2026: Die BI nennt Abgase, Stickoxide und Feinstaub sowie Inversionslagen im Talkessel, aber keinen sichtbaren braunen Rauch.",
+   "Einschränkung: Das Logo der BI zeigt schwarze Wolken. Das ist ein Symbol für Abgase und keine Sachbehauptung über sichtbaren Rauch; die Gegenseite kann es aber so lesen.",
+   "Richtig ist: Ein Gaskraftwerk erzeugt keinen braunen Rauch. Sichtbar sind allenfalls Wasserdampffahnen bei Kälte, unsichtbar bleiben CO₂ (188.000 t pro Jahr laut Planern) und Stickoxide."],
+  [BILD, PP + ", S. 4", LOGO, PFW, ANZ],
+  ["Gibt es irgendeine Veröffentlichung der BI mit „braunen Rauchwolken“?"],
+  fiktion="„Dichte, braune Rauchwolken“", typ="Fiktion/Fakt")
+
+p(FK, BW, "Bild, linke Seite „FIKTION“: ✗ „Kühlturm“ (im Bild als großer Naturzug-Kühlturm gezeichnet).",
+  "korrekt",
+  "Ein Kühlturm ist nicht geplant (Trockenkühlung). Hier liegt die BI falsch: Das Positionspapier spricht von „Kühltürmen“ und Industrieschnee. Der riesige Naturzug-Kühlturm im Bild überzeichnet aber auch diese Aussage.",
+  ["Positionspapier 11.11.2026, S. 6: „Wasserdampfausstoß der Kühltürme“, „Industrieschnee“.",
+   "Schaubild 8 (27.09.2026): Trockenkühlung, an Spitzentagen „adiabatische Unterstützung“ mit bis zu 430 m³ Wasser pro Tag. Verdunstung gibt es also zeitweise, einen Kühlturm nicht.",
+   "Empfehlung: Den Punkt im Positionspapier korrigieren (siehe auch Karte „Es sind keine Kühltürme geplant“)."],
+  [BILD, PP + ", S. 6", SB + ", Schaubild 8", PFW],
+  fiktion="„Kühlturm“", typ="Fiktion/Fakt")
+
+p(FK, BW, "Bild, linke Seite „FIKTION“: ✗ „Betrieb rund um die Uhr“.",
+  "widersprüchlich",
+  "Die eigenen Unterlagen beschreiben einen Betrieb, der dem sehr nahekommt. Die Einstufung als „Fiktion“ widerspricht dem, was Projektierer und Stadt selbst veröffentlicht haben.",
+  ["Schaubild 2 (27.09.2026): Rechnung mit rund 5.750 Betriebsstunden pro Jahr, also rund 65 % des Jahres, nicht 35 %.",
+   "Anzeige der Stadt 19.09.2026: Brennstoffzellen laufen rund 80 % der Zeit; Gasmotoren rund 23 Tage im Jahr; Betrieb im Dreischichtsystem.",
+   "Brennstoffzellen sind für Dauerbetrieb gebaut; das Rechenzentrum braucht Strom rund um die Uhr.",
+   "Die BI spricht von „dauerhafter Lärmbelästigung durch Lüftungsanlagen“ (Positionspapier S. 1). Das ist nahe an „rund um die Uhr“ und durch die Unterlagen gestützt."],
+  [BILD, SB + ", Schaubild 2", ANZ, PP + ", S. 1"],
+  ["Welche Betriebsstunden gelten: 35 %, 65 % oder 80 %?"],
+  fiktion="„Betrieb rund um die Uhr“", typ="Fiktion/Fakt")
+
+p(FK, BW, "Bild, linke Seite „FIKTION“: ✗ „Industrieller Großkomplex“.",
+  "irreführend",
+  "Nach eigenen Angaben ist es genau das: ein Gebäude von 160 × 90 × 20 m, bis 276 MW Leistung, rund 750 Mio. € Investition, auf einer Fläche, die dafür zum Sondergebiet umgewidmet werden soll. Das als Fiktion zu bezeichnen, verharmlost.",
+  ["GNZ 26.08.2026: 160 m lang, 90 m breit, 20 m hoch, Schornsteine bis 60 m, bis 276 MW, 750 Mio. €.",
+   "Grundstück: zuletzt vier Flurstücke mit 26.553 m² (Amtsblatt 50/2026).",
+   "Die BI schreibt von einem „fossilen Industriekomplex dieser Größe“ (Positionspapier S. 6). Die Aussage stammt also von der BI und ist durch die Maße gedeckt."],
+  [BILD, GNZ0826, AB50, PP + ", S. 6"],
+  fiktion="„Industrieller Großkomplex“", typ="Fiktion/Fakt")
+
+p(FK, BW, "Bild, linke Seite „FIKTION“: ✗ „Massiver Eingriff ins Landschaftsbild“.",
+  "braucht Einordnung",
+  "Ob ein Eingriff „massiv“ ist, ist eine Wertung. Die Maße sprechen aber eher für die BI: 160 m Gebäudelänge, 60 m hohe Schornsteine, erhöhte Lage am Stadtrand, rund 650 m bis zu den ersten Wohnstraßen.",
+  ["Die BI kritisiert die „Verunstaltung des Stadtbildes unseres Luftkurortes durch 60 Meter hohe Schornsteine“ (Positionspapier S. 1).",
+   "Messung der BI (Luftbild DOP20 Hessen, ±50 m): erste Wohnstraßen im Süden ca. 650 m, Elm ca. 1 km.",
+   "Eine Sichtbarkeitsanalyse oder Visualisierung von der Stadt aus liegt nicht vor."],
+  [BILD, PP + ", S. 1", PFW],
+  ["Wird eine Sichtbarkeitsanalyse von mehreren Standorten in der Stadt vorgelegt?"],
+  fiktion="„Massiver Eingriff ins Landschaftsbild“", typ="Fiktion/Fakt")
+
+p(FK, BW, "Bild, linke Seite „FIKTION“: ✗ „Gefahr für Gesundheit und Umwelt“.",
+  "braucht Einordnung",
+  "Dass es Risiken gibt, ist keine Fiktion: Stickoxide im Talkessel, 188.000 t CO₂ pro Jahr, Wasserstoff und Erdgas in großen Mengen. Wie groß die Gefahr ist, muss das Genehmigungsverfahren zeigen. Einzelne Aussagen der BI dazu waren überzogen (Chemiebetrieb, Ammoniak).",
+  ["Positionspapier: Stickoxide und Feinstaub bei Inversionslagen, Brände und Explosionen, Wasserstoff „extrem explosiv“.",
+   "Grenzwerte (44. BImSchV, TA Luft) müssen eingehalten werden; daraus folgt aber nicht, dass es keine Belastung gibt.",
+   "Siehe Karten zu Chemiebetrieb, Harnstofftank und Super-GAU: Dort lag die BI teils daneben."],
+  [BILD, PP + ", S. 4–5", ANZ],
+  fiktion="„Gefahr für Gesundheit und Umwelt“", typ="Fiktion/Fakt")
+
+p(FK, BW, "Bild, rechte Seite „WIRKLICHKEIT“: ✓ „Geplantes Kraftwerk – modern, effizient und emissionsarm“.",
+  "irreführend",
+  "„Modern“ und „effizient“ sind Werbeaussagen. „Emissionsarm“ passt nicht zu 188.000 t CO₂ pro Jahr laut Planern und zu Gasmotoren mit Stickoxid-Ausstoß.",
+  ["Anzeige der Stadt 19.09.2026: 188.000 t CO₂ pro Jahr.",
+   "Schaubilder 27.09.2026: 720.000 t CO₂ in den Gas-Jahren 2030–2033; Null erst ab 2034 mit Wasserstoff, der laut GNZ 16.12.2026 „blau“ sein soll, also aus Erdgas.",
+   "Effizienz von Brennstoffzellen ist hoch; die Gasmotoren und eine fehlende Abwärmenutzung senken den Gesamtwert."],
+  [BILD, ANZ, SB, GNZ1216],
+  typ="Werturteil")
+
+p(FK, BW, "Bild, rechte Seite „WIRKLICHKEIT“: ✓ „Moderne, architektonisch integrierte Fassade“.",
+  "unbelegt",
+  "Eine Fassadenplanung ist nicht öffentlich. Das Bild ist laut Impressum eine Illustration, keine Planung.",
+  ["Impressum frankcube.de: „Die Bilder zu ‚Fiktion und Wirklichkeit‘ sind Illustrationen.“",
+   "Die bisher gezeigten Visualisierungen unterscheiden sich (Schornsteinzahl 3 / 1 / 2)."],
+  [BILD, FC + ", Impressum", PFW],
+  ["Gibt es eine verbindliche Gestaltungsvorgabe im Bebauungsplan?"],
+  typ="Werturteil")
+
+p(FK, BW, "Bild, rechte Seite „WIRKLICHKEIT“: ✓ „Gebäudehöhe: ca. 20 m (Umgebungsbebauung: ca. 12 m)“.",
+  "braucht Einordnung",
+  "Die 20 m decken sich mit früheren Angaben. Weggelassen werden die Länge von 160 m und die Breite von 90 m, also eine Grundfläche von 14.400 m². Die 12 m Umgebungsbebauung sind nicht belegt.",
+  ["GNZ 26.08.2026: 160 × 90 × 20 m.",
+   "Zum Vergleich: 14.400 m² entsprechen rund zwei Fußballfeldern.",
+   "Das Bild zeigt den Baukörper deutlich kürzer, als 160 m im Verhältnis zu 20 m Höhe wären."],
+  [BILD, GNZ0826],
+  ["Welche Gebäude sind mit „Umgebungsbebauung ca. 12 m“ gemeint?"],
+  typ="Zahl")
+
+p(FK, BW, "Bild, rechte Seite „WIRKLICHKEIT“: ✓ „Hocheffiziente Energieerzeugung (≥ 60 % Brennstoffzellen …)“.",
+  "widersprüchlich",
+  "Der Anteil der Brennstoffzellen wechselt von Veröffentlichung zu Veröffentlichung. „Mindestens 60 %“ ist eine neue, niedrigere Zahl als früher.",
+  ["GNZ 26.08.2026: 80 % Brennstoffzellen, 20 % Gas.",
+   "Schaubild 3 (27.09.2026): 130 MW von 276 MW = 47 %.",
+   "Schaubild 4 (27.09.2026): 182 MW von 254,8 MW = 71 %.",
+   "Bild Dezember 2026: „≥ 60 %“."],
+  [BILD, GNZ0826, SB + ", Schaubilder 3 und 4", PFW],
+  ["Welche Aufteilung gilt verbindlich, und wird sie im Vertrag festgeschrieben?"],
+  typ="Zahl")
+
+p(FK, BW, "Bild, rechte Seite „WIRKLICHKEIT“: ✓ „Fügt sich in die Umgebung ein“.",
+  "irreführend",
+  "Werturteil, das die Maße ausblendet: 160 m Länge, 60 m hohe Schornsteine, Sondergebiet in einem bisherigen Gewerbegebiet. Das Bild erzeugt den Eindruck durch Bildaufbau (Windräder, Bäume, Perspektive), nicht durch Daten.",
+  ["Im Bild stehen Windräder direkt hinter dem Kraftwerk. Das nächste Windrad steht rund 3,7 km entfernt und ist vom Standort aus nicht zu sehen.",
+   "Die Schornsteinzahl wechselt zwischen den Darstellungen (3 / 1 / 2).",
+   "Eine Sichtbarkeitsanalyse fehlt."],
+  [BILD, PFW, GNZ0826],
+  typ="Werturteil")
+
+p(FK, BW, "Bild, rechte Seite „WIRKLICHKEIT“: „Windpark (Gesamthöhe: ca. 270 m)“ als Größenvergleich hinter dem Kraftwerk.",
+  "falsch",
+  "Rund um Schlüchtern steht kein Windrad mit 270 m. Die höchste Anlage in Betrieb ist die Vestas V150 bei Elm mit 241 m, die übrigen haben 123 bis 207 m. Selbst die 2026 genehmigten Repowering-Anlagen bei Wallroth erreichen höchstens 250 m. Das nächste Windrad zur Innenstadt (E-115, 207 m) steht rund 3,7 km vom Kraftwerk entfernt. Der überhöhte Vergleich lässt die 60 m hohen Schornsteine kleiner wirken.",
+  ["In Betrieb laut Anlagenliste RP Darmstadt (Stand 06/2024): Schlüchtern-Elm 1 × Vestas V150, 241 m (2022); Breitenbach 8 × Enercon E-115, 207 m (Nabe 149 m + 57,5 m Rotorradius = 206,5 m) und 1 × Enercon E-82, 179 bis 180 m (2018); Wallroth/Kressenbach 9 × Vestas V112, 196 m (Nabe 140 m + 56 m, 2015); Vollmerz (Buchonia) REpower 3.2M114, 200 m; ältere Anlagen 123 bis 170 m.",
+   "Genehmigt am 30.06.2026 (Repowering Wallroth/Hoher Berg, ersetzt 4 Altanlagen): Vestas V150 mit 241 m und Vestas V162 mit 250 m. Ob schon gebaut, ist offen.",
+   "Abstände (Messung der BI): E-115 Breitenbach im Wald westlich der A66, ca. 3,7 km vom Kraftwerk und ca. 1,2 km zu den nächsten Häusern „Auf der Röthe“; vom ersten Haus bis zum nächsten Windrad ca. 1,6 km, das Kraftwerk ist von dort nicht zu sehen.",
+   "Angaben der BI (Christian, 31.12.2026) zu Breitenbach und Wallroth II stimmen mit der Liste des RP Darmstadt überein; dort fehlt nur die V150 bei Elm."],
+  [BILD, "RP Darmstadt, Windenergieanlagen in Südhessen (Stand 06/2024): https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2024-06/windenergieanlagen-1.pdf",
+   "RP Darmstadt, öffentliche Bekanntmachung Repowering WP Schlüchtern-Wallroth (Genehmigung 30.06.2026): https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-07/zoeb_oeb_wp_schluechtern_wallroth_repowering-2026_09_03.pdf",
+   "thewindpower.net, Windparks Breitenbach, Schlüchtern-Wallroth, Schlüchtern-Elm", PFW, "Karte vergleich_windrad_kraftwerk_karte.jpg (BI, 30.12.2026)"],
+  ["Ist das Repowering Wallroth (250 m) schon gebaut oder in Bau?"],
+  typ="Zahl")
+
+
+SCREENS = Path(__file__).resolve().parent.parent / "app" / "static" / "screens"
+
 
 def main():
     out = []
@@ -582,6 +710,13 @@ def main():
         d["redaktion"] = None
         d["tags"] = []
         d["ki"][0]["raster"] = raster(i)
+        for endung in ("png", "jpg"):
+            if (SCREENS / f"{d['id']}.{endung}").exists():
+                d["screenshot"] = f"screens/{d['id']}.{endung}"
+                if d["bereich"] == "Bild Fiktion/Wirklichkeit" or d["id"] == "P028":
+                    d["screenshot_info"] = "frankcube.de/faktencheck, Bild „Fiktion / Wirklichkeit“ (laut Impressum Illustration), Markierung der BI"
+                else:
+                    d["screenshot_info"] = f"Screenshot frankcube.de, Seite „{d['seite']}“, aufgenommen am 31.12.2026"
         d["quelle_url"] = "https://frankcube.de/" + {
             "Start": "", "Kraftwerk Schlüchtern": "kraftwerk-schluechtern", "Faktencheck": "faktencheck",
             "Rechenzentrum Birstein": "rechenzentrum-birstein", "Chancen": "chancen", "Kritik": "kritik",

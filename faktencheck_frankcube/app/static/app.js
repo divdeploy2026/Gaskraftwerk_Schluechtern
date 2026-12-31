@@ -31,7 +31,17 @@ const api = {
       status = { server: false, ki: false };
       let lokal = null;
       try { lokal = JSON.parse(localStorage.getItem(LS) || "null"); } catch {}
-      doc = lokal || await (await fetch("seed.json")).json();
+      const seed = await (await fetch("seed.json")).json();
+      doc = lokal || seed;
+      if (lokal) { // neue Karten aus dem Seed ergänzen, eigene Arbeit bleibt
+        const da = new Set(doc.punkte.map(p => p.aussage)), ids = new Set(doc.punkte.map(p => p.id));
+        const nachA = Object.fromEntries(doc.punkte.map(p => [p.aussage, p]));
+        for (let p of seed.punkte) {
+          if (da.has(p.aussage)) { const alt = nachA[p.aussage]; if (p.screenshot && !("screenshot" in alt)) { alt.screenshot = p.screenshot; alt.screenshot_info = p.screenshot_info; } continue; }
+          if (ids.has(p.id)) { const nr = Math.max(0, ...doc.punkte.map(q => q.nr)) + 1; p = { ...p, id: "P" + String(nr).padStart(3, "0"), nr }; }
+          doc.punkte.push(p); ids.add(p.id);
+        }
+      }
     }
   },
   lokalSpeichern() { try { localStorage.setItem(LS, JSON.stringify(doc)); } catch {} },
@@ -85,6 +95,9 @@ function ersetze(p) { const i = doc.punkte.findIndex(x => x.id === p.id); if (i 
 const finde = id => doc.punkte.find(p => p.id === id);
 function jetzt() { const d = new Date(), z = n => String(n).padStart(2, "0"); return `${d.getFullYear()}-${z(d.getMonth() + 1)}-${z(d.getDate())}T${z(d.getHours())}:${z(d.getMinutes())}`; }
 const datum = s => { const m = /^(\d{4})-(\d\d)-(\d\d)/.exec(s || ""); return m ? `${m[3]}.${m[2]}.${m[1]}` : ""; };
+function verkleinern(datei, max = 1600) { // Bild als Daten-URL, lange Seite höchstens max Pixel
+  return new Promise((ok, nein) => { const img = new Image(); img.onload = () => { const s = Math.min(1, max / Math.max(img.width, img.height)); const c = document.createElement("canvas"); c.width = Math.round(img.width * s); c.height = Math.round(img.height * s); c.getContext("2d").drawImage(img, 0, 0, c.width, c.height); ok(c.toDataURL("image/jpeg", 0.85)); URL.revokeObjectURL(img.src); }; img.onerror = nein; img.src = URL.createObjectURL(datei); });
+}
 function toast(t) { const e = $("toast"); e.textContent = t; e.classList.add("zeigen"); clearTimeout(toast.t); toast.t = setTimeout(() => e.classList.remove("zeigen"), 2600); }
 
 // ---------- Ableitungen
@@ -189,6 +202,8 @@ function zeigeDetail(id) {
   const r = p.redaktion || {};
   $("d-inhalt").innerHTML = `
     <p class="meta">${esc(p.seite)} · ${esc(p.standort || "")} · ${esc(p.typ || "")} · <a href="${esc(p.quelle_url || "#")}" target="_blank" rel="noopener">${esc(p.quelle_url || "")}</a></p>
+    ${p.screenshot ? `<figure class="screen"><img src="${esc(p.screenshot)}" alt="Screenshot der Aussage auf frankcube.de" id="d-screen"><figcaption>${esc(p.screenshot_info || "Screenshot")} · zum Vergrößern anklicken</figcaption></figure>` : `<p class="meta">Noch kein Screenshot.</p>`}
+    <div class="knopfreihe klein"><label class="datei">Eigenen Screenshot einsetzen<input type="file" id="d-screen-datei" accept="image/*" hidden></label>${p.screenshot ? `<button id="d-screen-weg">Screenshot entfernen</button>` : ""}</div>
     ${p.fiktion ? `<p class="meta"><b>Von der Seite als „Fiktion“ bezeichnet:</b> ${esc(p.fiktion)}</p>` : ""}
     <div class="zitat" style="--farbe:${f}">${esc(p.aussage)}</div>
     <p><span class="stempel gross" style="--farbe:${f}">${esc(w.bewertung)}</span> <span class="von">${esc(w.von)}</span></p>
@@ -260,35 +275,72 @@ function praesentieren(ids) {
   if (!ids.length) return toast("Keine Punkte ausgewählt");
   $("praes").hidden = false; zeichneFolien(); geheZu(0);
 }
-function folieHtml(p) {
+function kopf(p, extra) {
+  return `<div class="fk"><span class="z1"><span class="rot">GASKRAFTWERK</span> SCHLÜCHTERN</span><span class="bereich">${esc(p.bereich)}</span><span class="nr">${extra || ""}Punkt ${p.nr}</span></div>`;
+}
+function screenFolieHtml(p, i) {
+  return `<section class="folie screen-folie" data-karte="${i}">
+    ${kopf(p, "Original · ")}
+    <div class="fik">So steht es auf frankcube.de${p.fiktion ? ` · dort als „Fiktion“ bezeichnet: ${esc(p.fiktion)}` : ""}</div>
+    <div class="screen-gross"><img src="${esc(p.screenshot)}" alt="Screenshot der Aussage auf frankcube.de"></div>
+    <div class="quelle-fuss">${esc(p.screenshot_info || "")} · Markierung: BI Lebenswertes Schlüchtern</div>
+  </section>`;
+}
+function folieHtml(p, i) {
   const w = wirksam(p), k = letzteKi(p) || {}, f = FARBE[w.bewertung] || "#999", r = raster(p);
   const mitBelege = $("p-belege").checked, mitRaster = $("p-raster").checked;
-  return `<section class="folie">
-    <div class="fk"><span class="z1"><span class="rot">GASKRAFTWERK</span> SCHLÜCHTERN</span><span class="bereich">${esc(p.bereich)}</span><span class="nr">Punkt ${p.nr}</span></div>
+  const begr = `<h4>Begründung</h4><ul>${(k.begruendung || []).slice(0, 5).map(x => `<li>${esc(x)}</li>`).join("")}</ul>
+        ${mitBelege && k.belege?.length ? `<h4>Belege</h4><ul class="belege">${k.belege.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}`;
+  const fuss = `<div class="quelle-fuss">Faktencheck der BI Lebenswertes Schlüchtern · Quelle: ${esc(doc.meta.quelle)} · Bewertung: ${esc(w.von)}${p.redaktion?.zeit ? ", " + datum(p.redaktion.zeit) : ""}</div>`;
+  if (p.screenshot) return `<section class="folie" data-karte="${i}">
+    ${kopf(p)}
+    <div class="zwei">
+      <div class="links">
+        <img class="screen-klein" src="${esc(p.screenshot)}" alt="Screenshot der Aussage auf frankcube.de">
+        ${p.fiktion ? `<div class="fik">Dort als „Fiktion“ bezeichnet: ${esc(p.fiktion)}</div>` : ""}
+        <div class="zitat klein" style="--farbe:${f}">${esc(p.aussage)}</div>
+      </div>
+      <div class="rechts">
+        <div class="bewertung-kopf">Bewertung der Redaktion</div>
+        <div><span class="stempel gross" style="--farbe:${f}">${esc(w.bewertung)}</span></div>
+        <div class="fazit">${esc(w.fazit)}</div>
+        ${begr}
+        ${mitRaster && r ? `<h4>Prüfraster</h4>${rasterHtml(r, true)}` : ""}
+      </div>
+    </div>
+    ${fuss}
+  </section>`;
+  return `<section class="folie" data-karte="${i}">
+    ${kopf(p)}
     ${p.fiktion ? `<div class="fik">Auf frankcube.de als „Fiktion“ bezeichnet: ${esc(p.fiktion)}</div>` : `<div class="fik">frankcube.de, Seite ${esc(p.seite)}</div>`}
     <div class="zitat" style="--farbe:${f}">${esc(p.aussage)}</div>
     <div><span class="stempel gross" style="--farbe:${f}">${esc(w.bewertung)}</span></div>
     <div class="fazit">${esc(w.fazit)}</div>
     <div class="spalten">
-      <div><h4>Begründung</h4><ul>${(k.begruendung || []).slice(0, 5).map(x => `<li>${esc(x)}</li>`).join("")}</ul>
-        ${mitBelege && k.belege?.length ? `<h4>Belege</h4><ul class="belege">${k.belege.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}</div>
+      <div>${begr}</div>
       <div>${mitRaster && r ? `<h4>Prüfraster</h4>${rasterHtml(r, true)}` : ""}</div>
     </div>
-    <div class="quelle-fuss">Faktencheck der BI Lebenswertes Schlüchtern · Quelle: ${esc(doc.meta.quelle)} · Bewertung: ${esc(w.von)}${p.redaktion?.zeit ? ", " + datum(p.redaktion.zeit) : ""}</div>
+    ${fuss}
   </section>`;
 }
 function zeichneFolien() {
   const liste = folienIds.map(finde).filter(Boolean);
-  const ueber = `<section class="folie"><div class="fk"><span class="z1"><span class="rot">GASKRAFTWERK</span> SCHLÜCHTERN</span><span class="bereich">Faktencheck frankcube.de: ${liste.length} Aussagen</span></div>
-    <div class="uebersicht">${liste.map((p, i) => { const w = wirksam(p); return `<button data-folie="${i + 1}" style="--farbe:${FARBE[w.bewertung]}"><span class="stempel" style="--farbe:${FARBE[w.bewertung]}">${esc(w.bewertung)}</span><b>${p.nr}. ${esc(p.bereich)}</b><span>${esc(p.aussage)}</span></button>`; }).join("")}</div>
+  const mitScreen = $("p-screen").checked;
+  let n = 1; const start = liste.map(p => { const s = n; n += (mitScreen && p.screenshot) ? 2 : 1; return s; });
+  const ueber = `<section class="folie" data-karte="0"><div class="fk"><span class="z1"><span class="rot">GASKRAFTWERK</span> SCHLÜCHTERN</span><span class="bereich">Faktencheck frankcube.de: ${liste.length} Aussagen</span></div>
+    <div class="uebersicht">${liste.map((p, i) => { const w = wirksam(p); return `<button data-folie="${start[i]}" style="--farbe:${FARBE[w.bewertung]}"><span class="stempel" style="--farbe:${FARBE[w.bewertung]}">${esc(w.bewertung)}</span><b>${p.nr}. ${esc(p.bereich)}</b><span>${esc(p.aussage)}</span></button>`; }).join("")}</div>
     <div class="quelle-fuss">Faktencheck der BI Lebenswertes Schlüchtern · ${esc(doc.meta.quelle)}</div></section>`;
-  $("p-folien").innerHTML = ueber + liste.map(folieHtml).join("");
+  $("p-folien").innerHTML = ueber + liste.map((p, i) => ((mitScreen && p.screenshot) ? screenFolieHtml(p, i + 1) : "") + folieHtml(p, i + 1)).join("");
 }
 let folie = 0;
 function geheZu(i) {
   const f = $("p-folien").children; folie = Math.max(0, Math.min(f.length - 1, i));
   f[folie]?.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", inline: "start", block: "nearest" });
-  $("p-zahl").textContent = folie === 0 ? `Übersicht · ${f.length - 1} Karten` : `${folie} / ${f.length - 1}`;
+  zahl();
+}
+function zahl() {
+  const f = $("p-folien").children, karte = +(f[folie]?.dataset.karte || 0), n = folienIds.length;
+  $("p-zahl").textContent = karte === 0 ? `Übersicht · ${n} Karten` : `Karte ${karte} / ${n}${f[folie].classList.contains("screen-folie") ? " · Original" : ""}`;
 }
 
 // ---------- Export
@@ -359,12 +411,21 @@ function binde() {
   $("d-zu").addEventListener("click", schliessen);
   $("detail").addEventListener("click", e => { if (e.target.id === "detail") schliessen(); });
   const blaettern = d => { const l = doc.punkte.filter(passt); const i = l.findIndex(p => p.id === offenId); const n = l[(i + d + l.length) % l.length]; if (n) location.hash = n.id; };
+  $("d-inhalt").addEventListener("change", async e => {
+    if (e.target.id !== "d-screen-datei" || !e.target.files[0]) return;
+    const p = finde(offenId), datei = e.target.files[0];
+    const url = await verkleinern(datei);
+    try { await api.punkt(p.id, { screenshot: url, screenshot_info: `Eigener Screenshot (${datei.name}), eingesetzt ${datum(jetzt())}` }); toast("Screenshot eingesetzt"); zeigeDetail(p.id); }
+    catch (err) { toast(err.message); }
+  });
   $("d-zurueck").addEventListener("click", () => blaettern(-1)); $("d-vor").addEventListener("click", () => blaettern(1));
   $("d-inhalt").addEventListener("click", async e => {
     const p = finde(offenId); if (!p) return;
     const t = e.target;
     try {
       if (t.id === "n-speichern") { const text = $("n-text").value.trim(); if (!text) return; await api.notiz(p.id, $("n-autor").value.trim(), text); toast("Notiz gespeichert"); zeichneKarten(); zeigeDetail(p.id); }
+      if (t.id === "d-screen") t.closest("figure").classList.toggle("gross");
+      if (t.id === "d-screen-weg") { await api.punkt(p.id, { screenshot: null, screenshot_info: null }); toast("Screenshot entfernt"); zeigeDetail(p.id); }
       if (t.dataset.notiz) { await api.notizLoeschen(p.id, t.dataset.notiz); zeichneKarten(); zeigeDetail(p.id); }
       if (t.id === "r-speichern") { await api.punkt(p.id, { status: $("r-status").value, redaktion: { bewertung: $("r-bew").value, fazit: $("r-fazit").value.trim(), von: $("r-von").value.trim() } }); toast("Bewertung gespeichert"); zeichneKarten(); zeigeDetail(p.id); }
       if (t.classList.contains("d-wahl")) { t.checked ? auswahl.add(p.id) : auswahl.delete(p.id); zeichneKarten(); }
@@ -382,8 +443,8 @@ function binde() {
   $("p-zu").addEventListener("click", () => { $("praes").hidden = true; });
   $("p-vor").addEventListener("click", () => geheZu(folie + 1)); $("p-zurueck").addEventListener("click", () => geheZu(folie - 1));
   $("p-folien").addEventListener("click", e => { const b = e.target.closest("[data-folie]"); if (b) geheZu(+b.dataset.folie); });
-  $("p-folien").addEventListener("scroll", () => { clearTimeout(geheZu.t); geheZu.t = setTimeout(() => { const w = $("p-folien").clientWidth; const i = Math.round($("p-folien").scrollLeft / w); if (i !== folie) { folie = i; const n = $("p-folien").children.length - 1; $("p-zahl").textContent = i === 0 ? `Übersicht · ${n} Karten` : `${i} / ${n}`; } }, 120); });
-  ["p-belege", "p-raster"].forEach(id => $(id).addEventListener("change", () => { const f = folie; zeichneFolien(); geheZu(f); }));
+  $("p-folien").addEventListener("scroll", () => { clearTimeout(geheZu.t); geheZu.t = setTimeout(() => { const w = $("p-folien").clientWidth; const i = Math.round($("p-folien").scrollLeft / w); if (i !== folie) { folie = i; zahl(); } }, 120); });
+  ["p-belege", "p-raster", "p-screen"].forEach(id => $(id).addEventListener("change", () => { const f = folie; zeichneFolien(); geheZu(f); }));
   $("p-druck").addEventListener("click", () => { try { window.print(); } catch { toast("Drucken ist hier nicht möglich. In der Docker-Fassung geht es."); } });
   addEventListener("keydown", e => {
     if (!$("praes").hidden) { if (e.key === "ArrowRight" || e.key === "PageDown" || e.key === " ") { e.preventDefault(); geheZu(folie + 1); } if (e.key === "ArrowLeft" || e.key === "PageUp") { e.preventDefault(); geheZu(folie - 1); } if (e.key === "Escape") $("praes").hidden = true; if (e.key === "Home") geheZu(0); return; }

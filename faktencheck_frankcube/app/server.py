@@ -28,6 +28,33 @@ def jetzt():
     return datetime.now().astimezone().isoformat(timespec="seconds")
 
 
+def seed_ergaenzen(doc):
+    """Neue Karten aus dem Seed in einen bestehenden Arbeitsstand übernehmen.
+
+    Bestehende Karten (mit Notizen und Bewertungen) bleiben unverändert. Erkannt wird
+    eine Karte am Wortlaut der Aussage; bei belegter Nummer wird hinten angehängt.
+    """
+    seed = json.loads(SEED.read_text(encoding="utf-8"))
+    vorhanden = {p.get("aussage") for p in doc["punkte"]}
+    ids = {p["id"] for p in doc["punkte"]}
+    neu = 0
+    nach_aussage = {p.get("aussage"): p for p in doc["punkte"]}
+    for p in seed["punkte"]:
+        if p.get("aussage") in vorhanden:
+            alt = nach_aussage[p.get("aussage")]
+            if p.get("screenshot") and "screenshot" not in alt:
+                alt["screenshot"], alt["screenshot_info"] = p["screenshot"], p.get("screenshot_info")
+                neu += 1
+            continue
+        if p["id"] in ids:
+            nr = max([q["nr"] for q in doc["punkte"]] + [0]) + 1
+            p = dict(p, id=f"P{nr:03d}", nr=nr)
+        doc["punkte"].append(p)
+        ids.add(p["id"])
+        neu += 1
+    return neu
+
+
 def laden():
     if not DATEI.exists():
         DATEN_DIR.mkdir(parents=True, exist_ok=True)
@@ -196,7 +223,7 @@ class Handler(SimpleHTTPRequestHandler):
                     p = finde(doc, t[2])
                 except KeyError:
                     return self._json({"fehler": "Punkt nicht gefunden"}, 404)
-                for k in ("seite", "bereich", "standort", "typ", "fiktion", "aussage", "fundstelle", "quelle_url", "status", "tags"):
+                for k in ("seite", "bereich", "standort", "typ", "fiktion", "aussage", "fundstelle", "quelle_url", "status", "tags", "screenshot", "screenshot_info"):
                     if k in daten:
                         p[k] = daten[k]
                 if "redaktion" in daten:
@@ -232,4 +259,11 @@ def main():
 
 
 if __name__ == "__main__":
+    if DATEI.exists():
+        with SPERRE:
+            _doc = laden()
+            _neu = seed_ergaenzen(_doc)
+            if _neu:
+                speichern(_doc)
+                print(f"{_neu} Karte(n) aus dem Seed ergänzt (neue Karten oder Screenshots)")
     main()
