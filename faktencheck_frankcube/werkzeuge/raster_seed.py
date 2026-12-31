@@ -1,4 +1,4 @@
-"""Prüfraster je Punkt (Vorgabe Christian, 30.12.2026, 23:18):
+"""Prüfraster je Punkt (Vorgabe der BI, 30.12.2026):
 1. Hat die BI das je so dargestellt? (bei „Fiktion“-Behauptungen)
 2. Haben Projektierer, BM oder Stadt es früher selbst so (oder anders) dargestellt?
 3. Stimmt die „Wirklichkeit“ überhaupt, und ist sie relevant?

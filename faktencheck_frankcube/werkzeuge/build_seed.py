@@ -688,7 +688,7 @@ p(FK, BW, "Bild, rechte Seite „WIRKLICHKEIT“: „Windpark (Gesamthöhe: ca. 
   ["In Betrieb laut Anlagenliste RP Darmstadt (Stand 06/2024): Schlüchtern-Elm 1 × Vestas V150, 241 m (2022); Breitenbach 8 × Enercon E-115, 207 m (Nabe 149 m + 57,5 m Rotorradius = 206,5 m) und 1 × Enercon E-82, 179 bis 180 m (2018); Wallroth/Kressenbach 9 × Vestas V112, 196 m (Nabe 140 m + 56 m, 2015); Vollmerz (Buchonia) REpower 3.2M114, 200 m; ältere Anlagen 123 bis 170 m.",
    "Genehmigt am 30.06.2026 (Repowering Wallroth/Hoher Berg, ersetzt 4 Altanlagen): Vestas V150 mit 241 m und Vestas V162 mit 250 m. Ob schon gebaut, ist offen.",
    "Abstände (Messung der BI): E-115 Breitenbach im Wald westlich der A66, ca. 3,7 km vom Kraftwerk und ca. 1,2 km zu den nächsten Häusern „Auf der Röthe“; vom ersten Haus bis zum nächsten Windrad ca. 1,6 km, das Kraftwerk ist von dort nicht zu sehen.",
-   "Angaben der BI (Christian, 31.12.2026) zu Breitenbach und Wallroth II stimmen mit der Liste des RP Darmstadt überein; dort fehlt nur die V150 bei Elm."],
+   "Angaben der BI (31.12.2026) zu Breitenbach und Wallroth II stimmen mit der Liste des RP Darmstadt überein; dort fehlt nur die V150 bei Elm."],
   [BILD, "RP Darmstadt, Windenergieanlagen in Südhessen (Stand 06/2024): https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2024-06/windenergieanlagen-1.pdf",
    "RP Darmstadt, öffentliche Bekanntmachung Repowering WP Schlüchtern-Wallroth (Genehmigung 30.06.2026): https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-07/zoeb_oeb_wp_schluechtern_wallroth_repowering-2026_09_03.pdf",
    "thewindpower.net, Windparks Breitenbach, Schlüchtern-Wallroth, Schlüchtern-Elm", PFW, "Karte vergleich_windrad_kraftwerk_karte.jpg (BI, 30.12.2026)"],
