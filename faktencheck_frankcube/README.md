@@ -9,7 +9,7 @@ Präsentation zeigen (Übersicht, dann eine Karte pro Seite) und als PDF drucken
 
 ```bash
 docker compose up -d --build
-# dann im Browser: http://localhost:8080
+# dann im Browser: http://localhost:8093
 ```
 
 Ohne Docker geht es auch: `python3 app/server.py` (Python 3.10+, für die KI-Prüfung `pip install "anthropic>=2.25"`).
@@ -33,7 +33,7 @@ neben `docker-compose.yml`: `ANTHROPIC_API_KEY=...`
 |---|---|---|
 | `KI_MODELL` | `claude-opus-5-6` | Modell. Claude Opus 5.6 setzt 30 Tage Datenaufbewahrung bei Anthropic voraus; ohne diese `claude-opus-5-5` eintragen. |
 | `KI_WEBSUCHE` | `1` | `0` schaltet die Websuche der KI ganz ab (sonst pro Prüfung wählbar). |
-| `PORT` | `8080` | Port des Servers. |
+| `PORT` | `8093` | Port des Servers. |
 
 Jede Prüfung bekommt die Karte, alle Notizen, den Prüfauftrag und die Quellenbasis
 `app/kontext_bi.md` mit. Ergebnisse werden als Verlauf an der Karte gespeichert, die

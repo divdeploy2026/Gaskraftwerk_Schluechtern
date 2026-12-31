@@ -252,7 +252,7 @@ class Handler(SimpleHTTPRequestHandler):
 
 
 def main():
-    port = int(os.environ.get("PORT", "8080"))
+    port = int(os.environ.get("PORT", "8093"))
     laden()
     print(f"Faktencheck läuft auf http://localhost:{port}  (Daten: {DATEI}, KI: {'an' if ki.verfuegbar() else 'aus'})")
     ThreadingHTTPServer(("0.0.0.0", port), Handler).serve_forever()

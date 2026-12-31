@@ -3,7 +3,7 @@ services:
     build: .
     image: bi-faktencheck-frankcube
     ports:
-      - "8080:8080"
+      - "8093:8093"
     volumes:
       - ./daten/arbeitsstand:/daten
     environment:
